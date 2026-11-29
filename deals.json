@@ -1,6 +1,17 @@
 {
- "updated": "2026-11-27T13:40:21+00:00",
+ "updated": "2026-11-29T07:24:53+00:00",
  "deals": [
+  {
+   "id": "528",
+   "city": "Marakéš",
+   "from": "z Budapešti",
+   "price": "69 €",
+   "dates": "12. 12. – 16. 12. 2026",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122116397499538174",
+   "image": "img/528.jpg",
+   "added": "2026-11-29T07:24:53+00:00"
+  },
   {
    "id": "506",
    "city": "Neapol",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122114635647538174",
    "image": "img/474.jpg",
    "added": "2026-11-24T14:37:56+00:00"
-  },
-  {
-   "id": "458",
-   "city": "Miláno",
-   "from": "z Viedne",
-   "price": "33 €",
-   "dates": "27. 1. – 1. 2. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122114634141538174",
-   "image": "img/458.jpg",
-   "added": "2026-11-24T14:34:53+00:00"
   }
  ]
 }
