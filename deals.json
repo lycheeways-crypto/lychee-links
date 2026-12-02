@@ -1,6 +1,17 @@
 {
- "updated": "2026-11-29T07:25:38+00:00",
+ "updated": "2026-12-02T16:46:45+00:00",
  "deals": [
+  {
+   "id": "592",
+   "city": "Los Angeles",
+   "from": "z Viedne",
+   "price": "530 €",
+   "dates": "12. 5. – 26. 5. 2027",
+   "subtitle": "1 prestup · Condor",
+   "url": "https://www.facebook.com/1392156887321744_122117726691538174",
+   "image": "img/592.jpg",
+   "added": "2026-12-02T16:46:45+00:00"
+  },
   {
    "id": "536",
    "city": "Chicago",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122114636847538174",
    "image": "img/468.jpg",
    "added": "2026-11-24T14:42:20+00:00"
-  },
-  {
-   "id": "473",
-   "city": "Boston",
-   "from": "z Viedne",
-   "price": "378 €",
-   "dates": "7. 3. – 14. 3. 2027",
-   "subtitle": "1 prestup · Aer Lingus",
-   "url": "https://www.facebook.com/1392156887321744_122114636487538174",
-   "image": "img/473.jpg",
-   "added": "2026-11-24T14:41:14+00:00"
   }
  ]
 }
