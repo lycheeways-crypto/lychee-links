@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-02T16:47:42+00:00",
+ "updated": "2026-12-02T17:37:04+00:00",
  "deals": [
+  {
+   "id": "587",
+   "city": "Bombaj",
+   "from": "z Prahy",
+   "price": "397 €",
+   "dates": "6. 4. – 14. 4. 2027",
+   "subtitle": "1 prestup · SAS",
+   "url": "https://www.facebook.com/1392156887321744_122117738691538174",
+   "image": "img/587.jpg",
+   "added": "2026-12-02T17:37:04+00:00"
+  },
   {
    "id": "576",
    "city": "Bangkok",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122114637159538174",
    "image": "img/464.jpg",
    "added": "2026-11-24T14:43:19+00:00"
-  },
-  {
-   "id": "466",
-   "city": "Sanya",
-   "from": "z Prahy",
-   "price": "565 €",
-   "dates": "25. 2. – 25. 3. 2027",
-   "subtitle": "Priamy let",
-   "url": "https://www.facebook.com/1392156887321744_122114636943538174",
-   "image": "img/466.jpg",
-   "added": "2026-11-24T14:42:51+00:00"
   }
  ]
 }
