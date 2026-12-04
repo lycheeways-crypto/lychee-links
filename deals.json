@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-04T10:36:44+00:00",
+ "updated": "2026-12-04T10:37:36+00:00",
  "deals": [
+  {
+   "id": "641",
+   "city": "Langkawi",
+   "from": "z Prahy",
+   "price": "690 €",
+   "dates": "7. 3. – 22. 3. 2027",
+   "subtitle": "3 prestupy · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122118339333538174",
+   "image": "img/641.jpg",
+   "added": "2026-12-04T10:37:36+00:00"
+  },
   {
    "id": "647",
    "city": "Astana",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122114999481538174",
    "image": "img/489.jpg",
    "added": "2026-11-25T15:00:03+00:00"
-  },
-  {
-   "id": "461",
-   "city": "Larnaka",
-   "from": "z Viedne",
-   "price": "38 €",
-   "dates": "17. 1. – 24. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122114637315538174",
-   "image": "img/461.jpg",
-   "added": "2026-11-24T14:43:50+00:00"
   }
  ]
 }
