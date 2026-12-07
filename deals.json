@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-06T14:46:33+00:00",
+ "updated": "2026-12-07T17:30:54+00:00",
  "deals": [
+  {
+   "id": "690",
+   "city": "Florencia",
+   "from": "z Prahy",
+   "price": "43 €",
+   "dates": "14. 4. – 21. 4. 2027",
+   "subtitle": "Priamy let",
+   "url": "https://www.facebook.com/1392156887321744_122119355793538174",
+   "image": "img/690.jpg",
+   "added": "2026-12-07T17:30:54+00:00"
+  },
   {
    "id": "670",
    "city": "Basel",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122115000423538174",
    "image": "img/482.jpg",
    "added": "2026-11-25T15:02:45+00:00"
-  },
-  {
-   "id": "484",
-   "city": "Šanghaj",
-   "from": "z Prahy",
-   "price": "583 €",
-   "dates": "4. 2. – 11. 2. 2027",
-   "subtitle": "1 prestup · Swiss",
-   "url": "https://www.facebook.com/1392156887321744_122115000237538174",
-   "image": "img/484.jpg",
-   "added": "2026-11-25T15:02:17+00:00"
   }
  ]
 }
