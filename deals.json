@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-08T10:30:58+00:00",
+ "updated": "2026-12-08T11:00:59+00:00",
  "deals": [
+  {
+   "id": "717",
+   "city": "New York",
+   "from": "z Viedne",
+   "price": "408 €",
+   "dates": "4. 3. – 11. 3. 2027",
+   "subtitle": "1 prestup · Condor",
+   "url": "https://www.facebook.com/1392156887321744_122119565307538174",
+   "image": "img/717.jpg",
+   "added": "2026-12-08T11:00:59+00:00"
+  },
   {
    "id": "715",
    "city": "Malé",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122115365019538174",
    "image": "img/497.jpg",
    "added": "2026-11-26T12:57:48+00:00"
-  },
-  {
-   "id": "499",
-   "city": "Chengdu",
-   "from": "z Budapešti",
-   "price": "613 €",
-   "dates": "7. 2. – 21. 2. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122115364803538174",
-   "image": "img/499.jpg",
-   "added": "2026-11-26T12:57:21+00:00"
   }
  ]
 }
