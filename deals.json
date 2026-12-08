@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-08T11:30:59+00:00",
+ "updated": "2026-12-08T12:01:12+00:00",
  "deals": [
+  {
+   "id": "706",
+   "city": "Miláno",
+   "from": "z Viedne",
+   "price": "38 €",
+   "dates": "15. 1. – 18. 1. 2027",
+   "subtitle": "Priamy let",
+   "url": "https://www.facebook.com/1392156887321744_122119588689538174",
+   "image": "img/706.jpg",
+   "added": "2026-12-08T12:01:12+00:00"
+  },
   {
    "id": "718",
    "city": "Boston",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122115366165538174",
    "image": "img/494.jpg",
    "added": "2026-11-26T12:59:48+00:00"
-  },
-  {
-   "id": "496",
-   "city": "Casablanca",
-   "from": "z Budapešti",
-   "price": "172 €",
-   "dates": "20. 1. – 22. 1. 2027",
-   "subtitle": "1 prestup · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122115365601538174",
-   "image": "img/496.jpg",
-   "added": "2026-11-26T12:58:54+00:00"
   }
  ]
 }
