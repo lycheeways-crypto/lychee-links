@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-08T12:01:12+00:00",
+ "updated": "2026-12-08T12:31:02+00:00",
  "deals": [
+  {
+   "id": "707",
+   "city": "Larnaka",
+   "from": "z Viedne",
+   "price": "40 €",
+   "dates": "10. 1. – 15. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122119597803538174",
+   "image": "img/707.jpg",
+   "added": "2026-12-08T12:31:02+00:00"
+  },
   {
    "id": "706",
    "city": "Miláno",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122115367881538174",
    "image": "img/493.jpg",
    "added": "2026-11-26T13:03:40+00:00"
-  },
-  {
-   "id": "494",
-   "city": "Bucharest",
-   "from": "z Budapešti",
-   "price": "47 €",
-   "dates": "11. 1. – 14. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122115366165538174",
-   "image": "img/494.jpg",
-   "added": "2026-11-26T12:59:48+00:00"
   }
  ]
 }
