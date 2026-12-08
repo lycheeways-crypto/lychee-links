@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-08T08:33:18+00:00",
+ "updated": "2026-12-08T09:00:54+00:00",
  "deals": [
+  {
+   "id": "708",
+   "city": "Marseille",
+   "from": "z Budapešti",
+   "price": "48 €",
+   "dates": "22. 12. 2026 – 1. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122119535559538174",
+   "image": "img/708.jpg",
+   "added": "2026-12-08T09:00:54+00:00"
+  },
   {
    "id": "705",
    "city": "Benátky",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122115000819538174",
    "image": "img/476.jpg",
    "added": "2026-11-25T15:03:37+00:00"
-  },
-  {
-   "id": "479",
-   "city": "Basel",
-   "from": "z Budapešti",
-   "price": "47 €",
-   "dates": "22. 12. 2026 – 1. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122115000633538174",
-   "image": "img/479.jpg",
-   "added": "2026-11-25T15:03:11+00:00"
   }
  ]
 }
