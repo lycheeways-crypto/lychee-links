@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-08T09:00:54+00:00",
+ "updated": "2026-12-08T09:30:57+00:00",
  "deals": [
+  {
+   "id": "711",
+   "city": "Luxor",
+   "from": "z Viedne",
+   "price": "201 €",
+   "dates": "12. 3. – 15. 3. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122119543299538174",
+   "image": "img/711.jpg",
+   "added": "2026-12-08T09:30:57+00:00"
+  },
   {
    "id": "708",
    "city": "Marseille",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122115364293538174",
    "image": "img/505.jpg",
    "added": "2026-11-26T12:56:05+00:00"
-  },
-  {
-   "id": "476",
-   "city": "Rím",
-   "from": "z Budapešti",
-   "price": "41 €",
-   "dates": "25. 12. 2026 – 11. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122115000819538174",
-   "image": "img/476.jpg",
-   "added": "2026-11-25T15:03:37+00:00"
   }
  ]
 }
