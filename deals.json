@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-08T10:00:57+00:00",
+ "updated": "2026-12-08T10:30:58+00:00",
  "deals": [
+  {
+   "id": "715",
+   "city": "Malé",
+   "from": "z Prahy",
+   "price": "649 €",
+   "dates": "15. 4. – 23. 4. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122119557465538174",
+   "image": "img/715.jpg",
+   "added": "2026-12-08T10:30:58+00:00"
+  },
   {
    "id": "713",
    "city": "Guangzhou",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122115364803538174",
    "image": "img/499.jpg",
    "added": "2026-11-26T12:57:21+00:00"
-  },
-  {
-   "id": "504",
-   "city": "Los Angeles",
-   "from": "z Budapešti",
-   "price": "588 €",
-   "dates": "1. 4. – 8. 4. 2027",
-   "subtitle": "1 prestup · LOT",
-   "url": "https://www.facebook.com/1392156887321744_122115364461538174",
-   "image": "img/504.jpg",
-   "added": "2026-11-26T12:56:31+00:00"
   }
  ]
 }
