@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-08T09:30:57+00:00",
+ "updated": "2026-12-08T10:00:57+00:00",
  "deals": [
+  {
+   "id": "713",
+   "city": "Guangzhou",
+   "from": "z Budapešti",
+   "price": "584 €",
+   "dates": "18. 3. – 8. 4. 2027",
+   "subtitle": "1 prestup · Air China",
+   "url": "https://www.facebook.com/1392156887321744_122119550307538174",
+   "image": "img/713.jpg",
+   "added": "2026-12-08T10:00:57+00:00"
+  },
   {
    "id": "711",
    "city": "Luxor",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122115364461538174",
    "image": "img/504.jpg",
    "added": "2026-11-26T12:56:31+00:00"
-  },
-  {
-   "id": "505",
-   "city": "Denver",
-   "from": "z Prahy",
-   "price": "631 €",
-   "dates": "22. 2. – 8. 3. 2027",
-   "subtitle": "2 prestupy · Condor",
-   "url": "https://www.facebook.com/1392156887321744_122115364293538174",
-   "image": "img/505.jpg",
-   "added": "2026-11-26T12:56:05+00:00"
   }
  ]
 }
