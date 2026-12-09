@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-09T09:01:05+00:00",
+ "updated": "2026-12-09T09:30:57+00:00",
  "deals": [
+  {
+   "id": "730",
+   "city": "Lahore",
+   "from": "z Viedne",
+   "price": "652 €",
+   "dates": "2. 3. – 23. 3. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122119872321538174",
+   "image": "img/730.jpg",
+   "added": "2026-12-09T09:30:57+00:00"
+  },
   {
    "id": "729",
    "city": "Šanghaj",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122115738453538174",
    "image": "img/511.jpg",
    "added": "2026-11-27T13:37:33+00:00"
-  },
-  {
-   "id": "514",
-   "city": "Soul",
-   "from": "z Prahy",
-   "price": "655 €",
-   "dates": "5. 3. – 12. 3. 2027",
-   "subtitle": "2 prestupy · LOT",
-   "url": "https://www.facebook.com/1392156887321744_122115732261538174",
-   "image": "img/514.jpg",
-   "added": "2026-11-27T13:18:57+00:00"
   }
  ]
 }
