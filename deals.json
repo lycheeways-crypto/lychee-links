@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-09T10:31:04+00:00",
+ "updated": "2026-12-09T11:01:07+00:00",
  "deals": [
+  {
+   "id": "733",
+   "city": "New York",
+   "from": "z Budapešti",
+   "price": "515 €",
+   "dates": "5. 3. – 12. 3. 2027",
+   "subtitle": "2 prestupy",
+   "url": "https://www.facebook.com/1392156887321744_122119976937538174",
+   "image": "img/733.jpg",
+   "added": "2026-12-09T11:01:07+00:00"
+  },
   {
    "id": "732",
    "city": "Las Vegas",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122115739599538174",
    "image": "img/506.jpg",
    "added": "2026-11-27T13:40:21+00:00"
-  },
-  {
-   "id": "507",
-   "city": "Sofia",
-   "from": "z Budapešti",
-   "price": "31 €",
-   "dates": "16. 1. – 17. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122115739347538174",
-   "image": "img/507.jpg",
-   "added": "2026-11-27T13:39:56+00:00"
   }
  ]
 }
