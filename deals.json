@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-09T08:31:00+00:00",
+ "updated": "2026-12-09T09:01:05+00:00",
  "deals": [
+  {
+   "id": "729",
+   "city": "Šanghaj",
+   "from": "z Prahy",
+   "price": "600 €",
+   "dates": "17. 3. – 28. 3. 2027",
+   "subtitle": "1 prestup · Turkish Airlines",
+   "url": "https://www.facebook.com/1392156887321744_122119862463538174",
+   "image": "img/729.jpg",
+   "added": "2026-12-09T09:01:05+00:00"
+  },
   {
    "id": "728",
    "city": "Soul",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122115732261538174",
    "image": "img/514.jpg",
    "added": "2026-11-27T13:18:57+00:00"
-  },
-  {
-   "id": "515",
-   "city": "Kochi",
-   "from": "z Viedne",
-   "price": "485 €",
-   "dates": "14. 4. – 29. 4. 2027",
-   "subtitle": "1 prestup · Etihad",
-   "url": "https://www.facebook.com/1392156887321744_122115731937538174",
-   "image": "img/515.jpg",
-   "added": "2026-11-27T13:18:10+00:00"
   }
  ]
 }
