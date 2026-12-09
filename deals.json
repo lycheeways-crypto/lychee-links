@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-09T08:01:08+00:00",
+ "updated": "2026-12-09T08:31:00+00:00",
  "deals": [
+  {
+   "id": "728",
+   "city": "Soul",
+   "from": "z Viedne",
+   "price": "582 €",
+   "dates": "15. 3. – 21. 3. 2027",
+   "subtitle": "1 prestup · Air China",
+   "url": "https://www.facebook.com/1392156887321744_122119855215538174",
+   "image": "img/728.jpg",
+   "added": "2026-12-09T08:31:00+00:00"
+  },
   {
    "id": "727",
    "city": "Osaka",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122115731937538174",
    "image": "img/515.jpg",
    "added": "2026-11-27T13:18:10+00:00"
-  },
-  {
-   "id": "519",
-   "city": "Seattle",
-   "from": "z Viedne",
-   "price": "498 €",
-   "dates": "22. 2. – 8. 3. 2027",
-   "subtitle": "1 prestup · Condor",
-   "url": "https://www.facebook.com/1392156887321744_122115730497538174",
-   "image": "img/519.jpg",
-   "added": "2026-11-27T13:14:28+00:00"
   }
  ]
 }
