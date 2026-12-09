@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-09T07:30:58+00:00",
+ "updated": "2026-12-09T08:01:08+00:00",
  "deals": [
+  {
+   "id": "727",
+   "city": "Osaka",
+   "from": "z Prahy",
+   "price": "658 €",
+   "dates": "17. 3. – 31. 3. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122119849065538174",
+   "image": "img/727.jpg",
+   "added": "2026-12-09T08:01:08+00:00"
+  },
   {
    "id": "722",
    "city": "Tirana",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122115730497538174",
    "image": "img/519.jpg",
    "added": "2026-11-27T13:14:28+00:00"
-  },
-  {
-   "id": "520",
-   "city": "Houston",
-   "from": "z Budapešti",
-   "price": "686 €",
-   "dates": "6. 2. – 20. 2. 2027",
-   "subtitle": "3 prestupy · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122115729549538174",
-   "image": "img/520.jpg",
-   "added": "2026-11-27T13:12:03+00:00"
   }
  ]
 }
