@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-08T12:31:02+00:00",
+ "updated": "2026-12-09T06:31:00+00:00",
  "deals": [
+  {
+   "id": "719",
+   "city": "Bari",
+   "from": "z Bratislavy",
+   "price": "47 €",
+   "dates": "29. 1. – 31. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122119831761538174",
+   "image": "img/719.jpg",
+   "added": "2026-12-09T06:31:00+00:00"
+  },
   {
    "id": "707",
    "city": "Larnaka",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122115368169538174",
    "image": "img/492.jpg",
    "added": "2026-11-26T13:04:11+00:00"
-  },
-  {
-   "id": "493",
-   "city": "Stockholm",
-   "from": "z Budapešti",
-   "price": "44 €",
-   "dates": "29. 1. – 31. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122115367881538174",
-   "image": "img/493.jpg",
-   "added": "2026-11-26T13:03:40+00:00"
   }
  ]
 }
