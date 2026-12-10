@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-10T12:30:58+00:00",
+ "updated": "2026-12-10T13:01:02+00:00",
  "deals": [
+  {
+   "id": "748",
+   "city": "Jerevan",
+   "from": "z Bratislavy",
+   "price": "56 €",
+   "dates": "14. 1. – 19. 1. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122120398293538174",
+   "image": "img/748.jpg",
+   "added": "2026-12-10T13:01:02+00:00"
+  },
   {
    "id": "747",
    "city": "Beirut",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122119535559538174",
    "image": "img/708.jpg",
    "added": "2026-12-08T09:00:54+00:00"
-  },
-  {
-   "id": "705",
-   "city": "Benátky",
-   "from": "z Budapešti",
-   "price": "34 €",
-   "dates": "11. 1. – 14. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air Malta",
-   "url": "https://www.facebook.com/1392156887321744_122119529043538174",
-   "image": "img/705.jpg",
-   "added": "2026-12-08T07:00:55+00:00"
   }
  ]
 }
