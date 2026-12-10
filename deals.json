@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-10T11:01:00+00:00",
+ "updated": "2026-12-10T11:30:51+00:00",
  "deals": [
+  {
+   "id": "745",
+   "city": "Chennai",
+   "from": "z Viedne",
+   "price": "615 €",
+   "dates": "1. 3. – 9. 3. 2027",
+   "subtitle": "1 prestup · Etihad",
+   "url": "https://www.facebook.com/1392156887321744_122120367573538174",
+   "image": "img/745.jpg",
+   "added": "2026-12-10T11:30:51+00:00"
+  },
   {
    "id": "744",
    "city": "Peking",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122118987687538174",
    "image": "img/670.jpg",
    "added": "2026-12-06T14:46:33+00:00"
-  },
-  {
-   "id": "631",
-   "city": "Miami",
-   "from": "z Budapešti",
-   "price": "325 €",
-   "dates": "18. 2. – 1. 3. 2027",
-   "subtitle": "1 prestup · Iberia",
-   "url": "https://www.facebook.com/1392156887321744_122118340017538174",
-   "image": "img/631.jpg",
-   "added": "2026-12-04T10:38:43+00:00"
   }
  ]
 }
