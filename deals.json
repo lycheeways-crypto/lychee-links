@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-10T11:30:51+00:00",
+ "updated": "2026-12-10T12:01:00+00:00",
  "deals": [
+  {
+   "id": "746",
+   "city": "Kuwait City",
+   "from": "z Viedne",
+   "price": "240 €",
+   "dates": "10. 3. – 20. 3. 2027",
+   "subtitle": "1 prestup · Pegasus",
+   "url": "https://www.facebook.com/1392156887321744_122120375583538174",
+   "image": "img/746.jpg",
+   "added": "2026-12-10T12:01:00+00:00"
+  },
   {
    "id": "745",
    "city": "Chennai",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122119355793538174",
    "image": "img/690.jpg",
    "added": "2026-12-07T17:30:54+00:00"
-  },
-  {
-   "id": "670",
-   "city": "Basel",
-   "from": "z Bratislavy",
-   "price": "41 €",
-   "dates": "22. 1. – 24. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122118987687538174",
-   "image": "img/670.jpg",
-   "added": "2026-12-06T14:46:33+00:00"
   }
  ]
 }
