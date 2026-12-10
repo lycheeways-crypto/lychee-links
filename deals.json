@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-10T10:00:56+00:00",
+ "updated": "2026-12-10T10:30:56+00:00",
  "deals": [
+  {
+   "id": "742",
+   "city": "Kapverdy",
+   "from": "z Budapešti",
+   "price": "229 €",
+   "dates": "10. 3. – 17. 3. 2027",
+   "subtitle": "1 prestup · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122120354025538174",
+   "image": "img/742.jpg",
+   "added": "2026-12-10T10:30:56+00:00"
+  },
   {
    "id": "741",
    "city": "Casablanca",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122118339333538174",
    "image": "img/641.jpg",
    "added": "2026-12-04T10:37:36+00:00"
-  },
-  {
-   "id": "647",
-   "city": "Astana",
-   "from": "z Prahy",
-   "price": "262 €",
-   "dates": "25. 1. – 16. 2. 2027",
-   "subtitle": "1 prestup · Turkish Airlines",
-   "url": "https://www.facebook.com/1392156887321744_122118339027538174",
-   "image": "img/647.jpg",
-   "added": "2026-12-04T10:36:44+00:00"
   }
  ]
 }
