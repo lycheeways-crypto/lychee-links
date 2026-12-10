@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-09T11:01:07+00:00",
+ "updated": "2026-12-10T07:31:02+00:00",
  "deals": [
+  {
+   "id": "735",
+   "city": "Tirana",
+   "from": "z Viedne",
+   "price": "45 €",
+   "dates": "21. 1. – 24. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122120310627538174",
+   "image": "img/735.jpg",
+   "added": "2026-12-10T07:31:02+00:00"
+  },
   {
    "id": "733",
    "city": "New York",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122116397499538174",
    "image": "img/528.jpg",
    "added": "2026-11-29T07:24:53+00:00"
-  },
-  {
-   "id": "506",
-   "city": "Neapol",
-   "from": "z Bratislavy",
-   "price": "30 €",
-   "dates": "21. 1. – 28. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122115739599538174",
-   "image": "img/506.jpg",
-   "added": "2026-11-27T13:40:21+00:00"
   }
  ]
 }
