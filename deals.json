@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-10T12:01:00+00:00",
+ "updated": "2026-12-10T12:30:58+00:00",
  "deals": [
+  {
+   "id": "747",
+   "city": "Beirut",
+   "from": "z Viedne",
+   "price": "205 €",
+   "dates": "24. 1. – 28. 1. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122120389635538174",
+   "image": "img/747.jpg",
+   "added": "2026-12-10T12:30:58+00:00"
+  },
   {
    "id": "746",
    "city": "Kuwait City",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122119529043538174",
    "image": "img/705.jpg",
    "added": "2026-12-08T07:00:55+00:00"
-  },
-  {
-   "id": "690",
-   "city": "Florencia",
-   "from": "z Prahy",
-   "price": "43 €",
-   "dates": "14. 4. – 21. 4. 2027",
-   "subtitle": "Priamy let",
-   "url": "https://www.facebook.com/1392156887321744_122119355793538174",
-   "image": "img/690.jpg",
-   "added": "2026-12-07T17:30:54+00:00"
   }
  ]
 }
