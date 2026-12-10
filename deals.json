@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-10T08:30:55+00:00",
+ "updated": "2026-12-10T09:00:53+00:00",
  "deals": [
+  {
+   "id": "739",
+   "city": "Solún",
+   "from": "z Budapešti",
+   "price": "43 €",
+   "dates": "22. 1. – 25. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122120331153538174",
+   "image": "img/739.jpg",
+   "added": "2026-12-10T09:00:53+00:00"
+  },
   {
    "id": "738",
    "city": "Rím",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122117727063538174",
    "image": "img/576.jpg",
    "added": "2026-12-02T16:47:42+00:00"
-  },
-  {
-   "id": "592",
-   "city": "Los Angeles",
-   "from": "z Viedne",
-   "price": "530 €",
-   "dates": "12. 5. – 26. 5. 2027",
-   "subtitle": "1 prestup · Condor",
-   "url": "https://www.facebook.com/1392156887321744_122117726691538174",
-   "image": "img/592.jpg",
-   "added": "2026-12-02T16:46:45+00:00"
   }
  ]
 }
