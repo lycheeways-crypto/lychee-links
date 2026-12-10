@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-10T07:31:02+00:00",
+ "updated": "2026-12-10T08:01:02+00:00",
  "deals": [
+  {
+   "id": "737",
+   "city": "Kolín nad Rýnom",
+   "from": "z Viedne",
+   "price": "51 €",
+   "dates": "21. 1. – 24. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122120317479538174",
+   "image": "img/737.jpg",
+   "added": "2026-12-10T08:01:02+00:00"
+  },
   {
    "id": "735",
    "city": "Tirana",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122116397793538174",
    "image": "img/536.jpg",
    "added": "2026-11-29T07:25:38+00:00"
-  },
-  {
-   "id": "528",
-   "city": "Marakéš",
-   "from": "z Budapešti",
-   "price": "69 €",
-   "dates": "12. 12. – 16. 12. 2026",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122116397499538174",
-   "image": "img/528.jpg",
-   "added": "2026-11-29T07:24:53+00:00"
   }
  ]
 }
