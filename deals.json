@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-11T06:00:58+00:00",
+ "updated": "2026-12-11T06:31:03+00:00",
  "deals": [
+  {
+   "id": "754",
+   "city": "Londýn",
+   "from": "z Košíc",
+   "price": "55 €",
+   "dates": "19. 1. – 26. 1. 2027",
+   "subtitle": "Priamy let",
+   "url": "https://www.facebook.com/1392156887321744_122120580981538174",
+   "image": "img/754.jpg",
+   "added": "2026-12-11T06:31:03+00:00"
+  },
   {
    "id": "751",
    "city": "Miláno",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122119557465538174",
    "image": "img/715.jpg",
    "added": "2026-12-08T10:30:58+00:00"
-  },
-  {
-   "id": "713",
-   "city": "Guangzhou",
-   "from": "z Budapešti",
-   "price": "584 €",
-   "dates": "18. 3. – 8. 4. 2027",
-   "subtitle": "1 prestup · Air China",
-   "url": "https://www.facebook.com/1392156887321744_122119550307538174",
-   "image": "img/713.jpg",
-   "added": "2026-12-08T10:00:57+00:00"
   }
  ]
 }
