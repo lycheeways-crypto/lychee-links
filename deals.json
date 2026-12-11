@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-11T07:00:53+00:00",
+ "updated": "2026-12-11T07:30:57+00:00",
  "deals": [
+  {
+   "id": "760",
+   "city": "Xian",
+   "from": "z Viedne",
+   "price": "653 €",
+   "dates": "1. 3. – 14. 3. 2027",
+   "subtitle": "2 prestupy · Finnair",
+   "url": "https://www.facebook.com/1392156887321744_122120592519538174",
+   "image": "img/760.jpg",
+   "added": "2026-12-11T07:30:57+00:00"
+  },
   {
    "id": "759",
    "city": "Jinan",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122119577709538174",
    "image": "img/718.jpg",
    "added": "2026-12-08T11:30:59+00:00"
-  },
-  {
-   "id": "717",
-   "city": "New York",
-   "from": "z Viedne",
-   "price": "408 €",
-   "dates": "4. 3. – 11. 3. 2027",
-   "subtitle": "1 prestup · Condor",
-   "url": "https://www.facebook.com/1392156887321744_122119565307538174",
-   "image": "img/717.jpg",
-   "added": "2026-12-08T11:00:59+00:00"
   }
  ]
 }
