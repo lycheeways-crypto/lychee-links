@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-11T06:31:03+00:00",
+ "updated": "2026-12-11T07:00:53+00:00",
  "deals": [
+  {
+   "id": "759",
+   "city": "Jinan",
+   "from": "z Budapešti",
+   "price": "641 €",
+   "dates": "26. 2. – 10. 3. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122120585427538174",
+   "image": "img/759.jpg",
+   "added": "2026-12-11T07:00:53+00:00"
+  },
   {
    "id": "754",
    "city": "Londýn",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122119565307538174",
    "image": "img/717.jpg",
    "added": "2026-12-08T11:00:59+00:00"
-  },
-  {
-   "id": "715",
-   "city": "Malé",
-   "from": "z Prahy",
-   "price": "649 €",
-   "dates": "15. 4. – 23. 4. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122119557465538174",
-   "image": "img/715.jpg",
-   "added": "2026-12-08T10:30:58+00:00"
   }
  ]
 }
