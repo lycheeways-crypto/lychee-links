@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-12T10:00:52+00:00",
+ "updated": "2026-12-12T10:30:57+00:00",
  "deals": [
+  {
+   "id": "776",
+   "city": "Marakéš",
+   "from": "z Budapešti",
+   "price": "70 €",
+   "dates": "11. 1. – 14. 1. 2027",
+   "subtitle": "1 prestup · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122120997753538174",
+   "image": "img/776.jpg",
+   "added": "2026-12-12T10:30:57+00:00"
+  },
   {
    "id": "777",
    "city": "Harbin",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122119872321538174",
    "image": "img/730.jpg",
    "added": "2026-12-09T09:30:57+00:00"
-  },
-  {
-   "id": "729",
-   "city": "Šanghaj",
-   "from": "z Prahy",
-   "price": "600 €",
-   "dates": "17. 3. – 28. 3. 2027",
-   "subtitle": "1 prestup · Turkish Airlines",
-   "url": "https://www.facebook.com/1392156887321744_122119862463538174",
-   "image": "img/729.jpg",
-   "added": "2026-12-09T09:01:05+00:00"
   }
  ]
 }
