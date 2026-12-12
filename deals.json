@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-12T09:00:50+00:00",
+ "updated": "2026-12-12T09:30:54+00:00",
  "deals": [
+  {
+   "id": "778",
+   "city": "Bombaj",
+   "from": "z Viedne",
+   "price": "380 €",
+   "dates": "23. 4. – 1. 5. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122120984811538174",
+   "image": "img/778.jpg",
+   "added": "2026-12-12T09:30:54+00:00"
+  },
   {
    "id": "780",
    "city": "Abú Zabí",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122119855215538174",
    "image": "img/728.jpg",
    "added": "2026-12-09T08:31:00+00:00"
-  },
-  {
-   "id": "727",
-   "city": "Osaka",
-   "from": "z Prahy",
-   "price": "658 €",
-   "dates": "17. 3. – 31. 3. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122119849065538174",
-   "image": "img/727.jpg",
-   "added": "2026-12-09T08:01:08+00:00"
   }
  ]
 }
