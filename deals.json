@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-12T08:31:04+00:00",
+ "updated": "2026-12-12T09:00:50+00:00",
  "deals": [
+  {
+   "id": "780",
+   "city": "Abú Zabí",
+   "from": "z Prahy",
+   "price": "233 €",
+   "dates": "8. 3. – 14. 3. 2027",
+   "subtitle": "1 prestup · Pegasus",
+   "url": "https://www.facebook.com/1392156887321744_122120978667538174",
+   "image": "img/780.jpg",
+   "added": "2026-12-12T09:00:50+00:00"
+  },
   {
    "id": "767",
    "city": "Atény",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122119849065538174",
    "image": "img/727.jpg",
    "added": "2026-12-09T08:01:08+00:00"
-  },
-  {
-   "id": "722",
-   "city": "Tirana",
-   "from": "z Viedne",
-   "price": "57 €",
-   "dates": "21. 1. – 24. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122119843353538174",
-   "image": "img/722.jpg",
-   "added": "2026-12-09T07:30:58+00:00"
   }
  ]
 }
