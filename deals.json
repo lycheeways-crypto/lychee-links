@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-12T12:00:55+00:00",
+ "updated": "2026-12-12T12:30:54+00:00",
  "deals": [
+  {
+   "id": "771",
+   "city": "Singapur",
+   "from": "z Bratislavy",
+   "price": "656 €",
+   "dates": "11. 2. – 14. 2. 2027",
+   "subtitle": "3 prestupy · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122121027489538174",
+   "image": "img/771.jpg",
+   "added": "2026-12-12T12:30:54+00:00"
+  },
   {
    "id": "772",
    "city": "Koh Samui",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122120310627538174",
    "image": "img/735.jpg",
    "added": "2026-12-10T07:31:02+00:00"
-  },
-  {
-   "id": "733",
-   "city": "New York",
-   "from": "z Budapešti",
-   "price": "515 €",
-   "dates": "5. 3. – 12. 3. 2027",
-   "subtitle": "2 prestupy",
-   "url": "https://www.facebook.com/1392156887321744_122119976937538174",
-   "image": "img/733.jpg",
-   "added": "2026-12-09T11:01:07+00:00"
   }
  ]
 }
