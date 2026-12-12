@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-12T11:30:50+00:00",
+ "updated": "2026-12-12T12:00:55+00:00",
  "deals": [
+  {
+   "id": "772",
+   "city": "Koh Samui",
+   "from": "z Viedne",
+   "price": "692 €",
+   "dates": "1. 5. – 12. 5. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122121021183538174",
+   "image": "img/772.jpg",
+   "added": "2026-12-12T12:00:55+00:00"
+  },
   {
    "id": "774",
    "city": "Agadir",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122119976937538174",
    "image": "img/733.jpg",
    "added": "2026-12-09T11:01:07+00:00"
-  },
-  {
-   "id": "732",
-   "city": "Las Vegas",
-   "from": "z Prahy",
-   "price": "575 €",
-   "dates": "6. 5. – 16. 5. 2027",
-   "subtitle": "1 prestup · Condor",
-   "url": "https://www.facebook.com/1392156887321744_122119915179538174",
-   "image": "img/732.jpg",
-   "added": "2026-12-09T10:31:04+00:00"
   }
  ]
 }
