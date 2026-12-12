@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-12T11:00:53+00:00",
+ "updated": "2026-12-12T11:30:50+00:00",
  "deals": [
+  {
+   "id": "774",
+   "city": "Agadir",
+   "from": "z Viedne",
+   "price": "65 €",
+   "dates": "7. 1. – 14. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122121014199538174",
+   "image": "img/774.jpg",
+   "added": "2026-12-12T11:30:50+00:00"
+  },
   {
    "id": "775",
    "city": "Káhira",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122119915179538174",
    "image": "img/732.jpg",
    "added": "2026-12-09T10:31:04+00:00"
-  },
-  {
-   "id": "731",
-   "city": "Baku",
-   "from": "z Bratislavy",
-   "price": "64 €",
-   "dates": "27. 1. – 3. 2. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122119888773538174",
-   "image": "img/731.jpg",
-   "added": "2026-12-09T10:00:59+00:00"
   }
  ]
 }
