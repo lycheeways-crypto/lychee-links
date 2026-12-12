@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-12T13:30:59+00:00",
+ "updated": "2026-12-12T14:00:53+00:00",
  "deals": [
+  {
+   "id": "768",
+   "city": "Alicante",
+   "from": "z Bratislavy",
+   "price": "27 €",
+   "dates": "11. 1. – 15. 1. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122121046089538174",
+   "image": "img/768.jpg",
+   "added": "2026-12-12T14:00:53+00:00"
+  },
   {
    "id": "769",
    "city": "Berlín",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122120331153538174",
    "image": "img/739.jpg",
    "added": "2026-12-10T09:00:53+00:00"
-  },
-  {
-   "id": "738",
-   "city": "Rím",
-   "from": "z Bratislavy",
-   "price": "34 €",
-   "dates": "23. 1. – 25. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122120322909538174",
-   "image": "img/738.jpg",
-   "added": "2026-12-10T08:30:55+00:00"
   }
  ]
 }
