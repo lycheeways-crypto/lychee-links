@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-12T12:30:54+00:00",
+ "updated": "2026-12-12T13:00:59+00:00",
  "deals": [
+  {
+   "id": "770",
+   "city": "Norimberg",
+   "from": "z Budapešti",
+   "price": "47 €",
+   "dates": "22. 1. – 29. 1. 2027",
+   "subtitle": "Priamy let",
+   "url": "https://www.facebook.com/1392156887321744_122121034233538174",
+   "image": "img/770.jpg",
+   "added": "2026-12-12T13:00:59+00:00"
+  },
   {
    "id": "771",
    "city": "Singapur",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122120317479538174",
    "image": "img/737.jpg",
    "added": "2026-12-10T08:01:02+00:00"
-  },
-  {
-   "id": "735",
-   "city": "Tirana",
-   "from": "z Viedne",
-   "price": "45 €",
-   "dates": "21. 1. – 24. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122120310627538174",
-   "image": "img/735.jpg",
-   "added": "2026-12-10T07:31:02+00:00"
   }
  ]
 }
