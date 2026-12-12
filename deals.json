@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-12T08:00:55+00:00",
+ "updated": "2026-12-12T08:31:04+00:00",
  "deals": [
+  {
+   "id": "767",
+   "city": "Atény",
+   "from": "z Bratislavy",
+   "price": "46 €",
+   "dates": "29. 1. – 1. 2. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122120973351538174",
+   "image": "img/767.jpg",
+   "added": "2026-12-12T08:31:04+00:00"
+  },
   {
    "id": "766",
    "city": "Sofia",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122119843353538174",
    "image": "img/722.jpg",
    "added": "2026-12-09T07:30:58+00:00"
-  },
-  {
-   "id": "721",
-   "city": "Rím",
-   "from": "z Košíc",
-   "price": "43 €",
-   "dates": "22. 12. – 26. 12. 2026",
-   "subtitle": "Priamy let · Wizz Air Malta",
-   "url": "https://www.facebook.com/1392156887321744_122119835643538174",
-   "image": "img/721.jpg",
-   "added": "2026-12-09T07:01:03+00:00"
   }
  ]
 }
