@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-13T09:30:54+00:00",
+ "updated": "2026-12-13T10:00:53+00:00",
  "deals": [
+  {
+   "id": "783",
+   "city": "Paríž",
+   "from": "z Budapešti",
+   "price": "45 €",
+   "dates": "19. 12. 2026 – 3. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122121283761538174",
+   "image": "img/783.jpg",
+   "added": "2026-12-13T10:00:53+00:00"
+  },
   {
    "id": "782",
    "city": "Gothenburg",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122120344839538174",
    "image": "img/741.jpg",
    "added": "2026-12-10T10:00:56+00:00"
-  },
-  {
-   "id": "740",
-   "city": "Šarm el-Šejk",
-   "from": "z Prahy",
-   "price": "114 €",
-   "dates": "11. 1. – 17. 1. 2027",
-   "subtitle": "1 prestup · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122120338095538174",
-   "image": "img/740.jpg",
-   "added": "2026-12-10T09:31:00+00:00"
   }
  ]
 }
