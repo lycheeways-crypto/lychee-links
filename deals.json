@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-13T10:00:53+00:00",
+ "updated": "2026-12-13T10:30:55+00:00",
  "deals": [
+  {
+   "id": "784",
+   "city": "Barcelona",
+   "from": "z Budapešti",
+   "price": "49 €",
+   "dates": "26. 2. – 1. 3. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122121289689538174",
+   "image": "img/784.jpg",
+   "added": "2026-12-13T10:30:55+00:00"
+  },
   {
    "id": "783",
    "city": "Paríž",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122120354025538174",
    "image": "img/742.jpg",
    "added": "2026-12-10T10:30:56+00:00"
-  },
-  {
-   "id": "741",
-   "city": "Casablanca",
-   "from": "z Budapešti",
-   "price": "165 €",
-   "dates": "14. 1. – 9. 2. 2027",
-   "subtitle": "1 prestup · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122120344839538174",
-   "image": "img/741.jpg",
-   "added": "2026-12-10T10:00:56+00:00"
   }
  ]
 }
