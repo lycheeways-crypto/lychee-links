@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-13T13:00:55+00:00",
+ "updated": "2026-12-13T13:30:55+00:00",
  "deals": [
+  {
+   "id": "794",
+   "city": "Jerevan",
+   "from": "z Prahy",
+   "price": "73 €",
+   "dates": "13. 1. – 17. 1. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122121374535538174",
+   "image": "img/794.jpg",
+   "added": "2026-12-13T13:30:55+00:00"
+  },
   {
    "id": "792",
    "city": "Dillí",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122120406537538174",
    "image": "img/749.jpg",
    "added": "2026-12-10T13:30:54+00:00"
-  },
-  {
-   "id": "748",
-   "city": "Jerevan",
-   "from": "z Bratislavy",
-   "price": "56 €",
-   "dates": "14. 1. – 19. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122120398293538174",
-   "image": "img/748.jpg",
-   "added": "2026-12-10T13:01:02+00:00"
   }
  ]
 }
