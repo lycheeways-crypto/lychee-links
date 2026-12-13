@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-13T12:30:51+00:00",
+ "updated": "2026-12-13T13:00:55+00:00",
  "deals": [
+  {
+   "id": "792",
+   "city": "Dillí",
+   "from": "z Viedne",
+   "price": "677 €",
+   "dates": "22. 3. – 30. 3. 2027",
+   "subtitle": "1 prestup · Qatar Airways",
+   "url": "https://www.facebook.com/1392156887321744_122121357885538174",
+   "image": "img/792.jpg",
+   "added": "2026-12-13T13:00:55+00:00"
+  },
   {
    "id": "791",
    "city": "Peking",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122120398293538174",
    "image": "img/748.jpg",
    "added": "2026-12-10T13:01:02+00:00"
-  },
-  {
-   "id": "747",
-   "city": "Beirut",
-   "from": "z Viedne",
-   "price": "205 €",
-   "dates": "24. 1. – 28. 1. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122120389635538174",
-   "image": "img/747.jpg",
-   "added": "2026-12-10T12:30:58+00:00"
   }
  ]
 }
