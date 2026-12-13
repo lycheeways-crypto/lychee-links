@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-13T11:00:52+00:00",
+ "updated": "2026-12-13T11:30:52+00:00",
  "deals": [
+  {
+   "id": "786",
+   "city": "Benátky",
+   "from": "z Budapešti",
+   "price": "27 €",
+   "dates": "23. 4. – 27. 4. 2027",
+   "subtitle": "Priamy let · Wizz Air Malta",
+   "url": "https://www.facebook.com/1392156887321744_122121303615538174",
+   "image": "img/786.jpg",
+   "added": "2026-12-13T11:30:52+00:00"
+  },
   {
    "id": "785",
    "city": "Rím",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122120367573538174",
    "image": "img/745.jpg",
    "added": "2026-12-10T11:30:51+00:00"
-  },
-  {
-   "id": "744",
-   "city": "Peking",
-   "from": "z Prahy",
-   "price": "582 €",
-   "dates": "5. 4. – 11. 4. 2027",
-   "subtitle": "1 prestup · Turkish Airlines",
-   "url": "https://www.facebook.com/1392156887321744_122120360943538174",
-   "image": "img/744.jpg",
-   "added": "2026-12-10T11:01:00+00:00"
   }
  ]
 }
