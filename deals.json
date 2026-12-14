@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-14T10:00:51+00:00",
+ "updated": "2026-12-14T10:31:00+00:00",
  "deals": [
+  {
+   "id": "801",
+   "city": "Phuket",
+   "from": "z Viedne",
+   "price": "501 €",
+   "dates": "28. 5. – 2. 6. 2027",
+   "subtitle": "1 prestup · Air China",
+   "url": "https://www.facebook.com/1392156887321744_122121671655538174",
+   "image": "img/801.jpg",
+   "added": "2026-12-14T10:31:00+00:00"
+  },
   {
    "id": "800",
    "city": "Bangkok",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122120603763538174",
    "image": "img/765.jpg",
    "added": "2026-12-11T08:30:14+00:00"
-  },
-  {
-   "id": "763",
-   "city": "Jerevan",
-   "from": "z Budapešti",
-   "price": "51 €",
-   "dates": "28. 2. – 29. 3. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122120598357538174",
-   "image": "img/763.jpg",
-   "added": "2026-12-11T08:00:53+00:00"
   }
  ]
 }
