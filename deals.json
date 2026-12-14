@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-14T12:00:58+00:00",
+ "updated": "2026-12-14T12:30:54+00:00",
  "deals": [
+  {
+   "id": "807",
+   "city": "Agadir",
+   "from": "z Bratislavy",
+   "price": "90 €",
+   "dates": "19. 12. – 20. 12. 2026",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122121728259538174",
+   "image": "img/807.jpg",
+   "added": "2026-12-14T12:30:54+00:00"
+  },
   {
    "id": "804",
    "city": "Singapur",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122120978667538174",
    "image": "img/780.jpg",
    "added": "2026-12-12T09:00:50+00:00"
-  },
-  {
-   "id": "767",
-   "city": "Atény",
-   "from": "z Bratislavy",
-   "price": "46 €",
-   "dates": "29. 1. – 1. 2. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122120973351538174",
-   "image": "img/767.jpg",
-   "added": "2026-12-12T08:31:04+00:00"
   }
  ]
 }
