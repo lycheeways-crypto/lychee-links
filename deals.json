@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-14T10:31:00+00:00",
+ "updated": "2026-12-14T11:00:55+00:00",
  "deals": [
+  {
+   "id": "802",
+   "city": "Hanoj",
+   "from": "z Prahy",
+   "price": "580 €",
+   "dates": "6. 3. – 20. 3. 2027",
+   "subtitle": "2 prestupy",
+   "url": "https://www.facebook.com/1392156887321744_122121678987538174",
+   "image": "img/802.jpg",
+   "added": "2026-12-14T11:00:55+00:00"
+  },
   {
    "id": "801",
    "city": "Phuket",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122120609139538174",
    "image": "img/753.jpg",
    "added": "2026-12-11T09:00:58+00:00"
-  },
-  {
-   "id": "765",
-   "city": "Seattle",
-   "from": "z Viedne",
-   "price": "604 €",
-   "dates": "16. 5. – 28. 5. 2027",
-   "subtitle": "1 prestup · Condor",
-   "url": "https://www.facebook.com/1392156887321744_122120603763538174",
-   "image": "img/765.jpg",
-   "added": "2026-12-11T08:30:14+00:00"
   }
  ]
 }
