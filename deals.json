@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-14T08:30:52+00:00",
+ "updated": "2026-12-14T09:01:11+00:00",
  "deals": [
+  {
+   "id": "798",
+   "city": "Krakov",
+   "from": "z Budapešti",
+   "price": "32 €",
+   "dates": "15. 1. – 17. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122121649695538174",
+   "image": "img/798.jpg",
+   "added": "2026-12-14T09:01:11+00:00"
+  },
   {
    "id": "797",
    "city": "Londýn",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122120585427538174",
    "image": "img/759.jpg",
    "added": "2026-12-11T07:00:53+00:00"
-  },
-  {
-   "id": "754",
-   "city": "Londýn",
-   "from": "z Košíc",
-   "price": "55 €",
-   "dates": "19. 1. – 26. 1. 2027",
-   "subtitle": "Priamy let",
-   "url": "https://www.facebook.com/1392156887321744_122120580981538174",
-   "image": "img/754.jpg",
-   "added": "2026-12-11T06:31:03+00:00"
   }
  ]
 }
