@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-14T11:00:55+00:00",
+ "updated": "2026-12-14T11:30:59+00:00",
  "deals": [
+  {
+   "id": "803",
+   "city": "Kuala Lumpur",
+   "from": "z Viedne",
+   "price": "632 €",
+   "dates": "10. 3. – 20. 3. 2027",
+   "subtitle": "1 prestup · Air China",
+   "url": "https://www.facebook.com/1392156887321744_122121686271538174",
+   "image": "img/803.jpg",
+   "added": "2026-12-14T11:30:59+00:00"
+  },
   {
    "id": "802",
    "city": "Hanoj",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122120967297538174",
    "image": "img/766.jpg",
    "added": "2026-12-12T08:00:55+00:00"
-  },
-  {
-   "id": "753",
-   "city": "Palermo",
-   "from": "z Bratislavy",
-   "price": "29 €",
-   "dates": "11. 1. – 18. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122120609139538174",
-   "image": "img/753.jpg",
-   "added": "2026-12-11T09:00:58+00:00"
   }
  ]
 }
