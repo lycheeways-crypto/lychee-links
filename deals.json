@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-14T09:01:11+00:00",
+ "updated": "2026-12-14T09:30:59+00:00",
  "deals": [
+  {
+   "id": "799",
+   "city": "Rím",
+   "from": "z Bratislavy",
+   "price": "25 €",
+   "dates": "11. 1. – 14. 1. 2027",
+   "subtitle": "Späť do Budapešti · Priamy let",
+   "url": "https://www.facebook.com/1392156887321744_122121657135538174",
+   "image": "img/799.jpg",
+   "added": "2026-12-14T09:30:59+00:00"
+  },
   {
    "id": "798",
    "city": "Krakov",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122120592519538174",
    "image": "img/760.jpg",
    "added": "2026-12-11T07:30:57+00:00"
-  },
-  {
-   "id": "759",
-   "city": "Jinan",
-   "from": "z Budapešti",
-   "price": "641 €",
-   "dates": "26. 2. – 10. 3. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122120585427538174",
-   "image": "img/759.jpg",
-   "added": "2026-12-11T07:00:53+00:00"
   }
  ]
 }
