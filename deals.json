@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-14T12:30:54+00:00",
+ "updated": "2026-12-14T13:00:57+00:00",
  "deals": [
+  {
+   "id": "808",
+   "city": "Shenzhen",
+   "from": "z Budapešti",
+   "price": "598 €",
+   "dates": "12. 4. – 19. 4. 2027",
+   "subtitle": "1 prestup · Air China",
+   "url": "https://www.facebook.com/1392156887321744_122121733329538174",
+   "image": "img/808.jpg",
+   "added": "2026-12-14T13:00:57+00:00"
+  },
   {
    "id": "807",
    "city": "Agadir",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122120984811538174",
    "image": "img/778.jpg",
    "added": "2026-12-12T09:30:54+00:00"
-  },
-  {
-   "id": "780",
-   "city": "Abú Zabí",
-   "from": "z Prahy",
-   "price": "233 €",
-   "dates": "8. 3. – 14. 3. 2027",
-   "subtitle": "1 prestup · Pegasus",
-   "url": "https://www.facebook.com/1392156887321744_122120978667538174",
-   "image": "img/780.jpg",
-   "added": "2026-12-12T09:00:50+00:00"
   }
  ]
 }
