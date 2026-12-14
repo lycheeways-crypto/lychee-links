@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-14T14:00:56+00:00",
+ "updated": "2026-12-14T14:30:57+00:00",
  "deals": [
+  {
+   "id": "813",
+   "city": "Jerevan",
+   "from": "z Bratislavy",
+   "price": "46 €",
+   "dates": "28. 1. – 31. 1. 2027",
+   "subtitle": "Späť do Budapešti · Priamy let",
+   "url": "https://www.facebook.com/1392156887321744_122121754437538174",
+   "image": "img/813.jpg",
+   "added": "2026-12-14T14:30:57+00:00"
+  },
   {
    "id": "810",
    "city": "Dillí",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121006459538174",
    "image": "img/775.jpg",
    "added": "2026-12-12T11:00:53+00:00"
-  },
-  {
-   "id": "776",
-   "city": "Marakéš",
-   "from": "z Budapešti",
-   "price": "70 €",
-   "dates": "11. 1. – 14. 1. 2027",
-   "subtitle": "1 prestup · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122120997753538174",
-   "image": "img/776.jpg",
-   "added": "2026-12-12T10:30:57+00:00"
   }
  ]
 }
