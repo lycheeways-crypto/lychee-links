@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-14T09:30:59+00:00",
+ "updated": "2026-12-14T10:00:51+00:00",
  "deals": [
+  {
+   "id": "800",
+   "city": "Bangkok",
+   "from": "z Prahy",
+   "price": "480 €",
+   "dates": "12. 4. – 11. 5. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122121664587538174",
+   "image": "img/800.jpg",
+   "added": "2026-12-14T10:00:51+00:00"
+  },
   {
    "id": "799",
    "city": "Rím",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122120598357538174",
    "image": "img/763.jpg",
    "added": "2026-12-11T08:00:53+00:00"
-  },
-  {
-   "id": "760",
-   "city": "Xian",
-   "from": "z Viedne",
-   "price": "653 €",
-   "dates": "1. 3. – 14. 3. 2027",
-   "subtitle": "2 prestupy · Finnair",
-   "url": "https://www.facebook.com/1392156887321744_122120592519538174",
-   "image": "img/760.jpg",
-   "added": "2026-12-11T07:30:57+00:00"
   }
  ]
 }
