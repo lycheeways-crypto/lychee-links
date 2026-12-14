@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-14T08:00:54+00:00",
+ "updated": "2026-12-14T08:30:52+00:00",
  "deals": [
+  {
+   "id": "797",
+   "city": "Londýn",
+   "from": "z Košíc",
+   "price": "34 €",
+   "dates": "20. 12. 2026 – 1. 1. 2027",
+   "subtitle": "Späť do Viedne · Priamy let",
+   "url": "https://www.facebook.com/1392156887321744_122121637551538174",
+   "image": "img/797.jpg",
+   "added": "2026-12-14T08:30:52+00:00"
+  },
   {
    "id": "795",
    "city": "Benátky",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122120580981538174",
    "image": "img/754.jpg",
    "added": "2026-12-11T06:31:03+00:00"
-  },
-  {
-   "id": "751",
-   "city": "Miláno",
-   "from": "z Viedne",
-   "price": "28 €",
-   "dates": "25. 1. – 1. 2. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122120576907538174",
-   "image": "img/751.jpg",
-   "added": "2026-12-11T06:00:58+00:00"
   }
  ]
 }
