@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-15T10:01:31+00:00",
+ "updated": "2026-12-15T10:30:55+00:00",
  "deals": [
+  {
+   "id": "831",
+   "city": "Baku",
+   "from": "z Budapešti",
+   "price": "74 €",
+   "dates": "11. 1. – 15. 1. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122121970017538174",
+   "image": "img/831.jpg",
+   "added": "2026-12-15T10:30:55+00:00"
+  },
   {
    "id": "829",
    "city": "Karachi",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121283761538174",
    "image": "img/783.jpg",
    "added": "2026-12-13T10:00:53+00:00"
-  },
-  {
-   "id": "782",
-   "city": "Gothenburg",
-   "from": "z Budapešti",
-   "price": "48 €",
-   "dates": "29. 1. – 31. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122121275937538174",
-   "image": "img/782.jpg",
-   "added": "2026-12-13T09:30:54+00:00"
   }
  ]
 }
