@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-15T08:00:54+00:00",
+ "updated": "2026-12-15T08:30:51+00:00",
  "deals": [
+  {
+   "id": "826",
+   "city": "Káhira",
+   "from": "z Prahy",
+   "price": "205 €",
+   "dates": "2. 3. – 11. 3. 2027",
+   "subtitle": "1 prestup · Wizz Air Malta",
+   "url": "https://www.facebook.com/1392156887321744_122121941997538174",
+   "image": "img/826.jpg",
+   "added": "2026-12-15T08:30:51+00:00"
+  },
   {
    "id": "823",
    "city": "Bali",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121034233538174",
    "image": "img/770.jpg",
    "added": "2026-12-12T13:00:59+00:00"
-  },
-  {
-   "id": "771",
-   "city": "Singapur",
-   "from": "z Bratislavy",
-   "price": "656 €",
-   "dates": "11. 2. – 14. 2. 2027",
-   "subtitle": "3 prestupy · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122121027489538174",
-   "image": "img/771.jpg",
-   "added": "2026-12-12T12:30:54+00:00"
   }
  ]
 }
