@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-15T07:00:51+00:00",
+ "updated": "2026-12-15T07:30:54+00:00",
  "deals": [
+  {
+   "id": "820",
+   "city": "Bangkok",
+   "from": "z Viedne",
+   "price": "505 €",
+   "dates": "9. 4. – 23. 4. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122121928905538174",
+   "image": "img/820.jpg",
+   "added": "2026-12-15T07:30:54+00:00"
+  },
   {
    "id": "816",
    "city": "Tirana",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121021183538174",
    "image": "img/772.jpg",
    "added": "2026-12-12T12:00:55+00:00"
-  },
-  {
-   "id": "774",
-   "city": "Agadir",
-   "from": "z Viedne",
-   "price": "65 €",
-   "dates": "7. 1. – 14. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122121014199538174",
-   "image": "img/774.jpg",
-   "added": "2026-12-12T11:30:50+00:00"
   }
  ]
 }
