@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-15T09:30:54+00:00",
+ "updated": "2026-12-15T10:01:31+00:00",
  "deals": [
+  {
+   "id": "829",
+   "city": "Karachi",
+   "from": "z Viedne",
+   "price": "457 €",
+   "dates": "1. 5. – 26. 5. 2027",
+   "subtitle": "1 prestup · Pegasus",
+   "url": "https://www.facebook.com/1392156887321744_122121960015538174",
+   "image": "img/829.jpg",
+   "added": "2026-12-15T10:01:31+00:00"
+  },
   {
    "id": "828",
    "city": "Chongqing",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121275937538174",
    "image": "img/782.jpg",
    "added": "2026-12-13T09:30:54+00:00"
-  },
-  {
-   "id": "768",
-   "city": "Alicante",
-   "from": "z Bratislavy",
-   "price": "27 €",
-   "dates": "11. 1. – 15. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122121046089538174",
-   "image": "img/768.jpg",
-   "added": "2026-12-12T14:00:53+00:00"
   }
  ]
 }
