@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-15T07:30:54+00:00",
+ "updated": "2026-12-15T08:00:54+00:00",
  "deals": [
+  {
+   "id": "823",
+   "city": "Bali",
+   "from": "z Budapešti",
+   "price": "615 €",
+   "dates": "4. 3. – 17. 3. 2027",
+   "subtitle": "3 prestupy",
+   "url": "https://www.facebook.com/1392156887321744_122121934443538174",
+   "image": "img/823.jpg",
+   "added": "2026-12-15T08:00:54+00:00"
+  },
   {
    "id": "820",
    "city": "Bangkok",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121027489538174",
    "image": "img/771.jpg",
    "added": "2026-12-12T12:30:54+00:00"
-  },
-  {
-   "id": "772",
-   "city": "Koh Samui",
-   "from": "z Viedne",
-   "price": "692 €",
-   "dates": "1. 5. – 12. 5. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122121021183538174",
-   "image": "img/772.jpg",
-   "added": "2026-12-12T12:00:55+00:00"
   }
  ]
 }
