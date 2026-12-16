@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-16T07:31:03+00:00",
+ "updated": "2026-12-16T08:00:50+00:00",
  "deals": [
+  {
+   "id": "838",
+   "city": "Miláno",
+   "from": "z Budapešti",
+   "price": "26 €",
+   "dates": "21. 1. – 25. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122122257867538174",
+   "image": "img/838.jpg",
+   "added": "2026-12-16T08:00:50+00:00"
+  },
   {
    "id": "837",
    "city": "Bucharest",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121341751538174",
    "image": "img/791.jpg",
    "added": "2026-12-13T12:30:51+00:00"
-  },
-  {
-   "id": "788",
-   "city": "Agadir",
-   "from": "z Budapešti",
-   "price": "117 €",
-   "dates": "10. 1. – 16. 1. 2027",
-   "subtitle": "2 prestupy · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122121323625538174",
-   "image": "img/788.jpg",
-   "added": "2026-12-13T12:00:54+00:00"
   }
  ]
 }
