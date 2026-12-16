@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-16T08:00:50+00:00",
+ "updated": "2026-12-16T08:30:57+00:00",
  "deals": [
+  {
+   "id": "839",
+   "city": "Larnaka",
+   "from": "z Budapešti",
+   "price": "36 €",
+   "dates": "16. 1. – 23. 1. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122122264317538174",
+   "image": "img/839.jpg",
+   "added": "2026-12-16T08:30:57+00:00"
+  },
   {
    "id": "838",
    "city": "Miláno",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121357885538174",
    "image": "img/792.jpg",
    "added": "2026-12-13T13:00:55+00:00"
-  },
-  {
-   "id": "791",
-   "city": "Peking",
-   "from": "z Budapešti",
-   "price": "605 €",
-   "dates": "17. 3. – 24. 3. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122121341751538174",
-   "image": "img/791.jpg",
-   "added": "2026-12-13T12:30:51+00:00"
   }
  ]
 }
