@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-16T11:30:55+00:00",
+ "updated": "2026-12-16T12:00:55+00:00",
  "deals": [
+  {
+   "id": "850",
+   "city": "San Francisco",
+   "from": "z Prahy",
+   "price": "536 €",
+   "dates": "26. 4. – 10. 5. 2027",
+   "subtitle": "1 prestup · Condor",
+   "url": "https://www.facebook.com/1392156887321744_122122312425538174",
+   "image": "img/850.jpg",
+   "added": "2026-12-16T12:00:55+00:00"
+  },
   {
    "id": "848",
    "city": "Bombaj",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121671655538174",
    "image": "img/801.jpg",
    "added": "2026-12-14T10:31:00+00:00"
-  },
-  {
-   "id": "800",
-   "city": "Bangkok",
-   "from": "z Prahy",
-   "price": "480 €",
-   "dates": "12. 4. – 11. 5. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122121664587538174",
-   "image": "img/800.jpg",
-   "added": "2026-12-14T10:00:51+00:00"
   }
  ]
 }
