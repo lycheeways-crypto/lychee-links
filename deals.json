@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-16T11:00:57+00:00",
+ "updated": "2026-12-16T11:30:55+00:00",
  "deals": [
+  {
+   "id": "848",
+   "city": "Bombaj",
+   "from": "z Budapešti",
+   "price": "460 €",
+   "dates": "1. 4. – 15. 4. 2027",
+   "subtitle": "1 prestup · British Airways",
+   "url": "https://www.facebook.com/1392156887321744_122122306467538174",
+   "image": "img/848.jpg",
+   "added": "2026-12-16T11:30:55+00:00"
+  },
   {
    "id": "847",
    "city": "Marakéš",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121664587538174",
    "image": "img/800.jpg",
    "added": "2026-12-14T10:00:51+00:00"
-  },
-  {
-   "id": "799",
-   "city": "Rím",
-   "from": "z Bratislavy",
-   "price": "25 €",
-   "dates": "11. 1. – 14. 1. 2027",
-   "subtitle": "Späť do Budapešti · Priamy let",
-   "url": "https://www.facebook.com/1392156887321744_122121657135538174",
-   "image": "img/799.jpg",
-   "added": "2026-12-14T09:30:59+00:00"
   }
  ]
 }
