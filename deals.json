@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-16T07:00:56+00:00",
+ "updated": "2026-12-16T07:31:03+00:00",
  "deals": [
+  {
+   "id": "837",
+   "city": "Bucharest",
+   "from": "z Budapešti",
+   "price": "24 €",
+   "dates": "15. 1. – 16. 1. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122122254351538174",
+   "image": "img/837.jpg",
+   "added": "2026-12-16T07:31:03+00:00"
+  },
   {
    "id": "836",
    "city": "Pafos",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121323625538174",
    "image": "img/788.jpg",
    "added": "2026-12-13T12:00:54+00:00"
-  },
-  {
-   "id": "786",
-   "city": "Benátky",
-   "from": "z Budapešti",
-   "price": "27 €",
-   "dates": "23. 4. – 27. 4. 2027",
-   "subtitle": "Priamy let · Wizz Air Malta",
-   "url": "https://www.facebook.com/1392156887321744_122121303615538174",
-   "image": "img/786.jpg",
-   "added": "2026-12-13T11:30:52+00:00"
   }
  ]
 }
