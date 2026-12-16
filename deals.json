@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-16T10:00:58+00:00",
+ "updated": "2026-12-16T10:30:55+00:00",
  "deals": [
+  {
+   "id": "843",
+   "city": "Ho Či Minovo Mesto",
+   "from": "z Budapešti",
+   "price": "565 €",
+   "dates": "4. 3. – 18. 3. 2027",
+   "subtitle": "2 prestupy · Air China",
+   "url": "https://www.facebook.com/1392156887321744_122122284837538174",
+   "image": "img/843.jpg",
+   "added": "2026-12-16T10:30:55+00:00"
+  },
   {
    "id": "842",
    "city": "Penang",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121649695538174",
    "image": "img/798.jpg",
    "added": "2026-12-14T09:01:11+00:00"
-  },
-  {
-   "id": "797",
-   "city": "Londýn",
-   "from": "z Košíc",
-   "price": "34 €",
-   "dates": "20. 12. 2026 – 1. 1. 2027",
-   "subtitle": "Späť do Viedne · Priamy let",
-   "url": "https://www.facebook.com/1392156887321744_122121637551538174",
-   "image": "img/797.jpg",
-   "added": "2026-12-14T08:30:52+00:00"
   }
  ]
 }
