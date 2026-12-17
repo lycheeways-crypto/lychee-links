@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-16T12:00:55+00:00",
+ "updated": "2026-12-17T09:00:53+00:00",
  "deals": [
+  {
+   "id": "851",
+   "city": "Barcelona",
+   "from": "z Bratislavy",
+   "price": "34 €",
+   "dates": "11. 1. – 14. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122122556049538174",
+   "image": "img/851.jpg",
+   "added": "2026-12-17T09:00:53+00:00"
+  },
   {
    "id": "850",
    "city": "San Francisco",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121678987538174",
    "image": "img/802.jpg",
    "added": "2026-12-14T11:00:55+00:00"
-  },
-  {
-   "id": "801",
-   "city": "Phuket",
-   "from": "z Viedne",
-   "price": "501 €",
-   "dates": "28. 5. – 2. 6. 2027",
-   "subtitle": "1 prestup · Air China",
-   "url": "https://www.facebook.com/1392156887321744_122121671655538174",
-   "image": "img/801.jpg",
-   "added": "2026-12-14T10:31:00+00:00"
   }
  ]
 }
