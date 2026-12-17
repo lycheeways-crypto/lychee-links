@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-17T10:00:53+00:00",
+ "updated": "2026-12-17T10:30:59+00:00",
  "deals": [
+  {
+   "id": "856",
+   "city": "Phuket",
+   "from": "z Prahy",
+   "price": "502 €",
+   "dates": "15. 3. – 31. 3. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122122573491538174",
+   "image": "img/856.jpg",
+   "added": "2026-12-17T10:30:59+00:00"
+  },
   {
    "id": "855",
    "city": "Miláno",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121728259538174",
    "image": "img/807.jpg",
    "added": "2026-12-14T12:30:54+00:00"
-  },
-  {
-   "id": "804",
-   "city": "Singapur",
-   "from": "z Viedne",
-   "price": "642 €",
-   "dates": "10. 4. – 19. 4. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122121710343538174",
-   "image": "img/804.jpg",
-   "added": "2026-12-14T12:00:58+00:00"
   }
  ]
 }
