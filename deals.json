@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-17T11:30:58+00:00",
+ "updated": "2026-12-17T12:01:02+00:00",
  "deals": [
+  {
+   "id": "860",
+   "city": "Manila",
+   "from": "z Budapešti",
+   "price": "606 €",
+   "dates": "16. 4. – 30. 4. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122122590531538174",
+   "image": "img/860.jpg",
+   "added": "2026-12-17T12:01:02+00:00"
+  },
   {
    "id": "858",
    "city": "Langkawi",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121748005538174",
    "image": "img/810.jpg",
    "added": "2026-12-14T14:00:56+00:00"
-  },
-  {
-   "id": "809",
-   "city": "Guangzhou",
-   "from": "z Viedne",
-   "price": "633 €",
-   "dates": "15. 5. – 17. 5. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122121739749538174",
-   "image": "img/809.jpg",
-   "added": "2026-12-14T13:30:53+00:00"
   }
  ]
 }
