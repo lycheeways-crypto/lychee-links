@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-17T12:01:02+00:00",
+ "updated": "2026-12-17T12:30:59+00:00",
  "deals": [
+  {
+   "id": "862",
+   "city": "Marakéš",
+   "from": "z Bratislavy",
+   "price": "111 €",
+   "dates": "22. 1. – 31. 1. 2027",
+   "subtitle": "1 prestup · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122122598661538174",
+   "image": "img/862.jpg",
+   "added": "2026-12-17T12:30:59+00:00"
+  },
   {
    "id": "860",
    "city": "Manila",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121754437538174",
    "image": "img/813.jpg",
    "added": "2026-12-14T14:30:57+00:00"
-  },
-  {
-   "id": "810",
-   "city": "Dillí",
-   "from": "z Viedne",
-   "price": "559 €",
-   "dates": "22. 3. – 30. 3. 2027",
-   "subtitle": "2 prestupy · Qatar Airways",
-   "url": "https://www.facebook.com/1392156887321744_122121748005538174",
-   "image": "img/810.jpg",
-   "added": "2026-12-14T14:00:56+00:00"
   }
  ]
 }
