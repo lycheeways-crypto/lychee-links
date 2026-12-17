@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-17T13:30:55+00:00",
+ "updated": "2026-12-17T14:00:53+00:00",
  "deals": [
+  {
+   "id": "869",
+   "city": "Ontario",
+   "from": "z Budapešti",
+   "price": "628 €",
+   "dates": "2. 5. – 16. 5. 2027",
+   "subtitle": "2 prestupy · British Airways",
+   "url": "https://www.facebook.com/1392156887321744_122122619019538174",
+   "image": "img/869.jpg",
+   "added": "2026-12-17T14:00:53+00:00"
+  },
   {
    "id": "868",
    "city": "Chicago",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121934443538174",
    "image": "img/823.jpg",
    "added": "2026-12-15T08:00:54+00:00"
-  },
-  {
-   "id": "820",
-   "city": "Bangkok",
-   "from": "z Viedne",
-   "price": "505 €",
-   "dates": "9. 4. – 23. 4. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122121928905538174",
-   "image": "img/820.jpg",
-   "added": "2026-12-15T07:30:54+00:00"
   }
  ]
 }
