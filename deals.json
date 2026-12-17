@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-17T09:00:53+00:00",
+ "updated": "2026-12-17T09:30:51+00:00",
  "deals": [
+  {
+   "id": "852",
+   "city": "Dublin",
+   "from": "z Viedne",
+   "price": "49 €",
+   "dates": "3. 3. – 11. 3. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122122561425538174",
+   "image": "img/852.jpg",
+   "added": "2026-12-17T09:30:51+00:00"
+  },
   {
    "id": "851",
    "city": "Barcelona",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121686271538174",
    "image": "img/803.jpg",
    "added": "2026-12-14T11:30:59+00:00"
-  },
-  {
-   "id": "802",
-   "city": "Hanoj",
-   "from": "z Prahy",
-   "price": "580 €",
-   "dates": "6. 3. – 20. 3. 2027",
-   "subtitle": "2 prestupy",
-   "url": "https://www.facebook.com/1392156887321744_122121678987538174",
-   "image": "img/802.jpg",
-   "added": "2026-12-14T11:00:55+00:00"
   }
  ]
 }
