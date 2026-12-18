@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-18T09:30:56+00:00",
+ "updated": "2026-12-18T10:01:04+00:00",
  "deals": [
+  {
+   "id": "882",
+   "city": "Hurghada",
+   "from": "z Prahy",
+   "price": "134 €",
+   "dates": "10. 1. – 14. 1. 2027",
+   "subtitle": "1 prestup · Pegasus",
+   "url": "https://www.facebook.com/1392156887321744_122122811073538174",
+   "image": "img/882.jpg",
+   "added": "2026-12-18T10:01:04+00:00"
+  },
   {
    "id": "880",
    "city": "Šarm el-Šejk",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121960015538174",
    "image": "img/829.jpg",
    "added": "2026-12-15T10:01:31+00:00"
-  },
-  {
-   "id": "828",
-   "city": "Chongqing",
-   "from": "z Budapešti",
-   "price": "619 €",
-   "dates": "1. 3. – 8. 3. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122121952791538174",
-   "image": "img/828.jpg",
-   "added": "2026-12-15T09:30:54+00:00"
   }
  ]
 }
