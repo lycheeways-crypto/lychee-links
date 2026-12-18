@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-18T10:01:04+00:00",
+ "updated": "2026-12-18T10:31:04+00:00",
  "deals": [
+  {
+   "id": "883",
+   "city": "Colombo",
+   "from": "z Prahy",
+   "price": "615 €",
+   "dates": "1. 4. – 18. 4. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122122816071538174",
+   "image": "img/883.jpg",
+   "added": "2026-12-18T10:31:04+00:00"
+  },
   {
    "id": "882",
    "city": "Hurghada",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121970017538174",
    "image": "img/831.jpg",
    "added": "2026-12-15T10:30:55+00:00"
-  },
-  {
-   "id": "829",
-   "city": "Karachi",
-   "from": "z Viedne",
-   "price": "457 €",
-   "dates": "1. 5. – 26. 5. 2027",
-   "subtitle": "1 prestup · Pegasus",
-   "url": "https://www.facebook.com/1392156887321744_122121960015538174",
-   "image": "img/829.jpg",
-   "added": "2026-12-15T10:01:31+00:00"
   }
  ]
 }
