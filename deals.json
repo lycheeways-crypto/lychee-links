@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-17T14:00:53+00:00",
+ "updated": "2026-12-18T08:30:58+00:00",
  "deals": [
+  {
+   "id": "875",
+   "city": "Bali",
+   "from": "z Viedne",
+   "price": "578 €",
+   "dates": "29. 5. – 23. 6. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122122790493538174",
+   "image": "img/875.jpg",
+   "added": "2026-12-18T08:30:58+00:00"
+  },
   {
    "id": "869",
    "city": "Ontario",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121941997538174",
    "image": "img/826.jpg",
    "added": "2026-12-15T08:30:51+00:00"
-  },
-  {
-   "id": "823",
-   "city": "Bali",
-   "from": "z Budapešti",
-   "price": "615 €",
-   "dates": "4. 3. – 17. 3. 2027",
-   "subtitle": "3 prestupy",
-   "url": "https://www.facebook.com/1392156887321744_122121934443538174",
-   "image": "img/823.jpg",
-   "added": "2026-12-15T08:00:54+00:00"
   }
  ]
 }
