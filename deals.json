@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-18T09:01:00+00:00",
+ "updated": "2026-12-18T09:30:56+00:00",
  "deals": [
+  {
+   "id": "880",
+   "city": "Šarm el-Šejk",
+   "from": "z Viedne",
+   "price": "126 €",
+   "dates": "17. 1. – 24. 1. 2027",
+   "subtitle": "1 prestup · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122122804977538174",
+   "image": "img/880.jpg",
+   "added": "2026-12-18T09:30:56+00:00"
+  },
   {
    "id": "879",
    "city": "Manila",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121952791538174",
    "image": "img/828.jpg",
    "added": "2026-12-15T09:30:54+00:00"
-  },
-  {
-   "id": "827",
-   "city": "Taipej",
-   "from": "z Budapešti",
-   "price": "484 €",
-   "dates": "6. 3. – 20. 3. 2027",
-   "subtitle": "1 prestup · Air China",
-   "url": "https://www.facebook.com/1392156887321744_122121948453538174",
-   "image": "img/827.jpg",
-   "added": "2026-12-15T09:00:54+00:00"
   }
  ]
 }
