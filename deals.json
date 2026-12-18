@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-18T12:00:59+00:00",
+ "updated": "2026-12-18T16:31:03+00:00",
  "deals": [
+  {
+   "id": "870",
+   "city": "Barcelona",
+   "from": "z Bratislavy",
+   "price": "25 €",
+   "dates": "1. 2. – 6. 2. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122122909947538174",
+   "image": "img/870.jpg",
+   "added": "2026-12-18T16:31:03+00:00"
+  },
   {
    "id": "888",
    "city": "Los Angeles",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122122254351538174",
    "image": "img/837.jpg",
    "added": "2026-12-16T07:31:03+00:00"
-  },
-  {
-   "id": "836",
-   "city": "Pafos",
-   "from": "z Bratislavy",
-   "price": "43 €",
-   "dates": "17. 1. – 22. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122122249083538174",
-   "image": "img/836.jpg",
-   "added": "2026-12-16T07:00:56+00:00"
   }
  ]
 }
