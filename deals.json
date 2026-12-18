@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-18T08:30:58+00:00",
+ "updated": "2026-12-18T09:01:00+00:00",
  "deals": [
+  {
+   "id": "879",
+   "city": "Manila",
+   "from": "z Viedne",
+   "price": "613 €",
+   "dates": "4. 5. – 24. 5. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122122795323538174",
+   "image": "img/879.jpg",
+   "added": "2026-12-18T09:01:00+00:00"
+  },
   {
    "id": "875",
    "city": "Bali",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122121948453538174",
    "image": "img/827.jpg",
    "added": "2026-12-15T09:00:54+00:00"
-  },
-  {
-   "id": "826",
-   "city": "Káhira",
-   "from": "z Prahy",
-   "price": "205 €",
-   "dates": "2. 3. – 11. 3. 2027",
-   "subtitle": "1 prestup · Wizz Air Malta",
-   "url": "https://www.facebook.com/1392156887321744_122121941997538174",
-   "image": "img/826.jpg",
-   "added": "2026-12-15T08:30:51+00:00"
   }
  ]
 }
