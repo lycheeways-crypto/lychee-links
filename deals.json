@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-19T10:01:01+00:00",
+ "updated": "2026-12-19T10:30:56+00:00",
  "deals": [
+  {
+   "id": "899",
+   "city": "Xian",
+   "from": "z Budapešti",
+   "price": "572 €",
+   "dates": "1. 4. – 12. 4. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122123058819538174",
+   "image": "img/899.jpg",
+   "added": "2026-12-19T10:30:56+00:00"
+  },
   {
    "id": "895",
    "city": "Phuket",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122122284837538174",
    "image": "img/843.jpg",
    "added": "2026-12-16T10:30:55+00:00"
-  },
-  {
-   "id": "842",
-   "city": "Penang",
-   "from": "z Viedne",
-   "price": "549 €",
-   "dates": "8. 4. – 19. 4. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122122279899538174",
-   "image": "img/842.jpg",
-   "added": "2026-12-16T10:00:58+00:00"
   }
  ]
 }
