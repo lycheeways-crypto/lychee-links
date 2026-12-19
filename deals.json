@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-19T09:01:13+00:00",
+ "updated": "2026-12-19T09:31:03+00:00",
  "deals": [
+  {
+   "id": "894",
+   "city": "Singapur",
+   "from": "z Budapešti",
+   "price": "668 €",
+   "dates": "1. 4. – 4. 4. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122123049471538174",
+   "image": "img/894.jpg",
+   "added": "2026-12-19T09:31:03+00:00"
+  },
   {
    "id": "892",
    "city": "Benátky",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122122275033538174",
    "image": "img/841.jpg",
    "added": "2026-12-16T09:31:04+00:00"
-  },
-  {
-   "id": "840",
-   "city": "Yogyakarta",
-   "from": "z Viedne",
-   "price": "549 €",
-   "dates": "8. 4. – 19. 4. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122122270227538174",
-   "image": "img/840.jpg",
-   "added": "2026-12-16T09:01:02+00:00"
   }
  ]
 }
