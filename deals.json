@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-19T12:01:01+00:00",
+ "updated": "2026-12-19T12:30:58+00:00",
  "deals": [
+  {
+   "id": "905",
+   "city": "Toronto",
+   "from": "z Viedne",
+   "price": "471 €",
+   "dates": "12. 3. – 18. 3. 2027",
+   "subtitle": "1 prestup · Condor",
+   "url": "https://www.facebook.com/1392156887321744_122123086983538174",
+   "image": "img/905.jpg",
+   "added": "2026-12-19T12:30:58+00:00"
+  },
   {
    "id": "904",
    "city": "Los Angeles",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122122556049538174",
    "image": "img/851.jpg",
    "added": "2026-12-17T09:00:53+00:00"
-  },
-  {
-   "id": "850",
-   "city": "San Francisco",
-   "from": "z Prahy",
-   "price": "536 €",
-   "dates": "26. 4. – 10. 5. 2027",
-   "subtitle": "1 prestup · Condor",
-   "url": "https://www.facebook.com/1392156887321744_122122312425538174",
-   "image": "img/850.jpg",
-   "added": "2026-12-16T12:00:55+00:00"
   }
  ]
 }
