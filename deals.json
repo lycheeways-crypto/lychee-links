@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-19T10:30:56+00:00",
+ "updated": "2026-12-19T11:01:02+00:00",
  "deals": [
+  {
+   "id": "900",
+   "city": "Bombaj",
+   "from": "z Bratislavy",
+   "price": "569 €",
+   "dates": "21. 4. – 27. 4. 2027",
+   "subtitle": "3 prestupy · Pegasus",
+   "url": "https://www.facebook.com/1392156887321744_122123065527538174",
+   "image": "img/900.jpg",
+   "added": "2026-12-19T11:01:02+00:00"
+  },
   {
    "id": "899",
    "city": "Xian",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122122292211538174",
    "image": "img/847.jpg",
    "added": "2026-12-16T11:00:57+00:00"
-  },
-  {
-   "id": "843",
-   "city": "Ho Či Minovo Mesto",
-   "from": "z Budapešti",
-   "price": "565 €",
-   "dates": "4. 3. – 18. 3. 2027",
-   "subtitle": "2 prestupy · Air China",
-   "url": "https://www.facebook.com/1392156887321744_122122284837538174",
-   "image": "img/843.jpg",
-   "added": "2026-12-16T10:30:55+00:00"
   }
  ]
 }
