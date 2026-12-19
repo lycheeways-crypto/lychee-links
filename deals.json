@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-19T08:30:58+00:00",
+ "updated": "2026-12-19T09:01:13+00:00",
  "deals": [
+  {
+   "id": "892",
+   "city": "Benátky",
+   "from": "z Viedne",
+   "price": "29 €",
+   "dates": "14. 1. – 18. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122123044665538174",
+   "image": "img/892.jpg",
+   "added": "2026-12-19T09:01:13+00:00"
+  },
   {
    "id": "891",
    "city": "Tirana",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122122270227538174",
    "image": "img/840.jpg",
    "added": "2026-12-16T09:01:02+00:00"
-  },
-  {
-   "id": "839",
-   "city": "Larnaka",
-   "from": "z Budapešti",
-   "price": "36 €",
-   "dates": "16. 1. – 23. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122122264317538174",
-   "image": "img/839.jpg",
-   "added": "2026-12-16T08:30:57+00:00"
   }
  ]
 }
