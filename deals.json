@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-19T09:31:03+00:00",
+ "updated": "2026-12-19T10:01:01+00:00",
  "deals": [
+  {
+   "id": "895",
+   "city": "Phuket",
+   "from": "z Budapešti",
+   "price": "625 €",
+   "dates": "6. 4. – 19. 4. 2027",
+   "subtitle": "1 prestup · Air China",
+   "url": "https://www.facebook.com/1392156887321744_122123053893538174",
+   "image": "img/895.jpg",
+   "added": "2026-12-19T10:01:01+00:00"
+  },
   {
    "id": "894",
    "city": "Singapur",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122122279899538174",
    "image": "img/842.jpg",
    "added": "2026-12-16T10:00:58+00:00"
-  },
-  {
-   "id": "841",
-   "city": "Kuching",
-   "from": "z Viedne",
-   "price": "560 €",
-   "dates": "8. 4. – 19. 4. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122122275033538174",
-   "image": "img/841.jpg",
-   "added": "2026-12-16T09:31:04+00:00"
   }
  ]
 }
