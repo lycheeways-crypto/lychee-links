@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T09:30:56+00:00",
+ "updated": "2026-12-20T10:00:59+00:00",
  "deals": [
+  {
+   "id": "915",
+   "city": "Hongkong",
+   "from": "z Budapešti",
+   "price": "521 €",
+   "dates": "8. 3. – 17. 3. 2027",
+   "subtitle": "1 prestup · Air China",
+   "url": "https://www.facebook.com/1392156887321744_122123302785538174",
+   "image": "img/915.jpg",
+   "added": "2026-12-20T10:00:59+00:00"
+  },
   {
    "id": "914",
    "city": "Nairobi",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122122598661538174",
    "image": "img/862.jpg",
    "added": "2026-12-17T12:30:59+00:00"
-  },
-  {
-   "id": "860",
-   "city": "Manila",
-   "from": "z Budapešti",
-   "price": "606 €",
-   "dates": "16. 4. – 30. 4. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122122590531538174",
-   "image": "img/860.jpg",
-   "added": "2026-12-17T12:01:02+00:00"
   }
  ]
 }
