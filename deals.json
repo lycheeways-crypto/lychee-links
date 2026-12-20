@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-19T13:00:58+00:00",
+ "updated": "2026-12-20T07:30:56+00:00",
  "deals": [
+  {
+   "id": "907",
+   "city": "Palermo",
+   "from": "z Bratislavy",
+   "price": "19 €",
+   "dates": "10. 1. – 14. 1. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122123273871538174",
+   "image": "img/907.jpg",
+   "added": "2026-12-20T07:30:56+00:00"
+  },
   {
    "id": "906",
    "city": "Seattle",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122122566369538174",
    "image": "img/855.jpg",
    "added": "2026-12-17T10:00:53+00:00"
-  },
-  {
-   "id": "852",
-   "city": "Dublin",
-   "from": "z Viedne",
-   "price": "49 €",
-   "dates": "3. 3. – 11. 3. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122122561425538174",
-   "image": "img/852.jpg",
-   "added": "2026-12-17T09:30:51+00:00"
   }
  ]
 }
