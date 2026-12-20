@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T07:30:56+00:00",
+ "updated": "2026-12-20T08:00:56+00:00",
  "deals": [
+  {
+   "id": "909",
+   "city": "Malaga",
+   "from": "z Bratislavy",
+   "price": "35 €",
+   "dates": "24. 1. – 29. 1. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122123277363538174",
+   "image": "img/909.jpg",
+   "added": "2026-12-20T08:00:56+00:00"
+  },
   {
    "id": "907",
    "city": "Palermo",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122122573491538174",
    "image": "img/856.jpg",
    "added": "2026-12-17T10:30:59+00:00"
-  },
-  {
-   "id": "855",
-   "city": "Miláno",
-   "from": "z Prahy",
-   "price": "27 €",
-   "dates": "20. 1. – 27. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122122566369538174",
-   "image": "img/855.jpg",
-   "added": "2026-12-17T10:00:53+00:00"
   }
  ]
 }
