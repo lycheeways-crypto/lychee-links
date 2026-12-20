@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T10:30:55+00:00",
+ "updated": "2026-12-20T11:00:58+00:00",
  "deals": [
+  {
+   "id": "917",
+   "city": "Šanghaj",
+   "from": "z Viedne",
+   "price": "550 €",
+   "dates": "10. 5. – 28. 5. 2027",
+   "subtitle": "1 prestup · Finnair",
+   "url": "https://www.facebook.com/1392156887321744_122123315259538174",
+   "image": "img/917.jpg",
+   "added": "2026-12-20T11:00:58+00:00"
+  },
   {
    "id": "916",
    "city": "Soul",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122122610613538174",
    "image": "img/868.jpg",
    "added": "2026-12-17T13:30:55+00:00"
-  },
-  {
-   "id": "864",
-   "city": "Islamabad",
-   "from": "z Viedne",
-   "price": "560 €",
-   "dates": "6. 4. – 4. 5. 2027",
-   "subtitle": "1 prestup · British Airways",
-   "url": "https://www.facebook.com/1392156887321744_122122604265538174",
-   "image": "img/864.jpg",
-   "added": "2026-12-17T13:00:59+00:00"
   }
  ]
 }
