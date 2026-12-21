@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-21T10:30:56+00:00",
+ "updated": "2026-12-21T11:00:58+00:00",
  "deals": [
+  {
+   "id": "935",
+   "city": "Astana",
+   "from": "z Bratislavy",
+   "price": "137 €",
+   "dates": "5. 2. – 15. 2. 2027",
+   "subtitle": "1 prestup · Pegasus",
+   "url": "https://www.facebook.com/1392156887321744_122123578569538174",
+   "image": "img/935.jpg",
+   "added": "2026-12-21T11:00:58+00:00"
+  },
   {
    "id": "932",
    "city": "Šanghaj",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122122839945538174",
    "image": "img/887.jpg",
    "added": "2026-12-18T11:30:58+00:00"
-  },
-  {
-   "id": "884",
-   "city": "Dubaj",
-   "from": "z Prahy",
-   "price": "230 €",
-   "dates": "4. 1. – 13. 1. 2027",
-   "subtitle": "Priamy let",
-   "url": "https://www.facebook.com/1392156887321744_122122832787538174",
-   "image": "img/884.jpg",
-   "added": "2026-12-18T11:00:56+00:00"
   }
  ]
 }
