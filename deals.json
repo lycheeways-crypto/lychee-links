@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-21T09:31:09+00:00",
+ "updated": "2026-12-21T10:01:01+00:00",
  "deals": [
+  {
+   "id": "931",
+   "city": "Chengdu",
+   "from": "z Viedne",
+   "price": "570 €",
+   "dates": "12. 5. – 31. 5. 2027",
+   "subtitle": "2 prestupy · Finnair",
+   "url": "https://www.facebook.com/1392156887321744_122123568699538174",
+   "image": "img/931.jpg",
+   "added": "2026-12-21T10:01:01+00:00"
+  },
   {
    "id": "929",
    "city": "Kapverdy",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122122816071538174",
    "image": "img/883.jpg",
    "added": "2026-12-18T10:31:04+00:00"
-  },
-  {
-   "id": "882",
-   "city": "Hurghada",
-   "from": "z Prahy",
-   "price": "134 €",
-   "dates": "10. 1. – 14. 1. 2027",
-   "subtitle": "1 prestup · Pegasus",
-   "url": "https://www.facebook.com/1392156887321744_122122811073538174",
-   "image": "img/882.jpg",
-   "added": "2026-12-18T10:01:04+00:00"
   }
  ]
 }
