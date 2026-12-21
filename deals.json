@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-21T11:00:58+00:00",
+ "updated": "2026-12-21T11:30:58+00:00",
  "deals": [
+  {
+   "id": "936",
+   "city": "Vancouver",
+   "from": "z Prahy",
+   "price": "471 €",
+   "dates": "2. 5. – 10. 5. 2027",
+   "subtitle": "1 prestup · Condor",
+   "url": "https://www.facebook.com/1392156887321744_122123586591538174",
+   "image": "img/936.jpg",
+   "added": "2026-12-21T11:30:58+00:00"
+  },
   {
    "id": "935",
    "city": "Astana",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122122848171538174",
    "image": "img/888.jpg",
    "added": "2026-12-18T12:00:59+00:00"
-  },
-  {
-   "id": "887",
-   "city": "Miami",
-   "from": "z Budapešti",
-   "price": "566 €",
-   "dates": "31. 5. – 10. 6. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122122839945538174",
-   "image": "img/887.jpg",
-   "added": "2026-12-18T11:30:58+00:00"
   }
  ]
 }
