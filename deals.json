@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-21T12:01:13+00:00",
+ "updated": "2026-12-21T12:31:00+00:00",
  "deals": [
+  {
+   "id": "930",
+   "city": "Dakar",
+   "from": "z Viedne",
+   "price": "450 €",
+   "dates": "14. 4. – 22. 4. 2027",
+   "subtitle": "2 prestupy · Vueling",
+   "url": "https://www.facebook.com/1392156887321744_122123602791538174",
+   "image": "img/930.jpg",
+   "added": "2026-12-21T12:31:00+00:00"
+  },
   {
    "id": "937",
    "city": "Los Angeles",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123035161538174",
    "image": "img/890.jpg",
    "added": "2026-12-19T08:00:53+00:00"
-  },
-  {
-   "id": "870",
-   "city": "Barcelona",
-   "from": "z Bratislavy",
-   "price": "25 €",
-   "dates": "1. 2. – 6. 2. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122122909947538174",
-   "image": "img/870.jpg",
-   "added": "2026-12-18T16:31:03+00:00"
   }
  ]
 }
