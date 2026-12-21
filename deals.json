@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-21T07:30:56+00:00",
+ "updated": "2026-12-21T08:01:00+00:00",
  "deals": [
+  {
+   "id": "923",
+   "city": "Basel",
+   "from": "z Bratislavy",
+   "price": "35 €",
+   "dates": "22. 1. – 24. 1. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122123547087538174",
+   "image": "img/923.jpg",
+   "added": "2026-12-21T08:01:00+00:00"
+  },
   {
    "id": "922",
    "city": "Varna",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122122790493538174",
    "image": "img/875.jpg",
    "added": "2026-12-18T08:30:58+00:00"
-  },
-  {
-   "id": "869",
-   "city": "Ontario",
-   "from": "z Budapešti",
-   "price": "628 €",
-   "dates": "2. 5. – 16. 5. 2027",
-   "subtitle": "2 prestupy · British Airways",
-   "url": "https://www.facebook.com/1392156887321744_122122619019538174",
-   "image": "img/869.jpg",
-   "added": "2026-12-17T14:00:53+00:00"
   }
  ]
 }
