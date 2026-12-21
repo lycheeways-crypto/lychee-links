@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-21T08:30:58+00:00",
+ "updated": "2026-12-21T09:00:57+00:00",
  "deals": [
+  {
+   "id": "925",
+   "city": "Varšava",
+   "from": "z Budapešti",
+   "price": "32 €",
+   "dates": "8. 1. – 11. 1. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122123556561538174",
+   "image": "img/925.jpg",
+   "added": "2026-12-21T09:00:57+00:00"
+  },
   {
    "id": "924",
    "city": "Gdansk",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122122804977538174",
    "image": "img/880.jpg",
    "added": "2026-12-18T09:30:56+00:00"
-  },
-  {
-   "id": "879",
-   "city": "Manila",
-   "from": "z Viedne",
-   "price": "613 €",
-   "dates": "4. 5. – 24. 5. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122122795323538174",
-   "image": "img/879.jpg",
-   "added": "2026-12-18T09:01:00+00:00"
   }
  ]
 }
