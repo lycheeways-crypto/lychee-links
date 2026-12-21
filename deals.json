@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-21T08:01:00+00:00",
+ "updated": "2026-12-21T08:30:58+00:00",
  "deals": [
+  {
+   "id": "924",
+   "city": "Gdansk",
+   "from": "z Prahy",
+   "price": "35 €",
+   "dates": "16. 1. – 18. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122123552427538174",
+   "image": "img/924.jpg",
+   "added": "2026-12-21T08:30:58+00:00"
+  },
   {
    "id": "923",
    "city": "Basel",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122122795323538174",
    "image": "img/879.jpg",
    "added": "2026-12-18T09:01:00+00:00"
-  },
-  {
-   "id": "875",
-   "city": "Bali",
-   "from": "z Viedne",
-   "price": "578 €",
-   "dates": "29. 5. – 23. 6. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122122790493538174",
-   "image": "img/875.jpg",
-   "added": "2026-12-18T08:30:58+00:00"
   }
  ]
 }
