@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-22T09:00:58+00:00",
+ "updated": "2026-12-22T09:31:02+00:00",
  "deals": [
+  {
+   "id": "942",
+   "city": "Rím",
+   "from": "z Viedne",
+   "price": "31 €",
+   "dates": "22. 1. – 30. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122123863983538174",
+   "image": "img/942.jpg",
+   "added": "2026-12-22T09:31:02+00:00"
+  },
   {
    "id": "940",
    "city": "Edinburgh",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123053893538174",
    "image": "img/895.jpg",
    "added": "2026-12-19T10:01:01+00:00"
-  },
-  {
-   "id": "894",
-   "city": "Singapur",
-   "from": "z Budapešti",
-   "price": "668 €",
-   "dates": "1. 4. – 4. 4. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122123049471538174",
-   "image": "img/894.jpg",
-   "added": "2026-12-19T09:31:03+00:00"
   }
  ]
 }
