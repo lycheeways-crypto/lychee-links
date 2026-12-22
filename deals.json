@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-22T08:31:02+00:00",
+ "updated": "2026-12-22T09:00:58+00:00",
  "deals": [
+  {
+   "id": "940",
+   "city": "Edinburgh",
+   "from": "z Viedne",
+   "price": "53 €",
+   "dates": "18. 1. – 25. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122123858457538174",
+   "image": "img/940.jpg",
+   "added": "2026-12-22T09:00:58+00:00"
+  },
   {
    "id": "939",
    "city": "Miláno",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123049471538174",
    "image": "img/894.jpg",
    "added": "2026-12-19T09:31:03+00:00"
-  },
-  {
-   "id": "892",
-   "city": "Benátky",
-   "from": "z Viedne",
-   "price": "29 €",
-   "dates": "14. 1. – 18. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122123044665538174",
-   "image": "img/892.jpg",
-   "added": "2026-12-19T09:01:13+00:00"
   }
  ]
 }
