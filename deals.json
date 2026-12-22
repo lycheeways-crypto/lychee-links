@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-22T12:01:01+00:00",
+ "updated": "2026-12-22T12:31:00+00:00",
  "deals": [
+  {
+   "id": "951",
+   "city": "Muscat",
+   "from": "z Budapešti",
+   "price": "190 €",
+   "dates": "28. 2. – 6. 3. 2027",
+   "subtitle": "2 prestupy · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122123900607538174",
+   "image": "img/951.jpg",
+   "added": "2026-12-22T12:31:00+00:00"
+  },
   {
    "id": "949",
    "city": "Malé",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123092611538174",
    "image": "img/906.jpg",
    "added": "2026-12-19T13:00:58+00:00"
-  },
-  {
-   "id": "905",
-   "city": "Toronto",
-   "from": "z Viedne",
-   "price": "471 €",
-   "dates": "12. 3. – 18. 3. 2027",
-   "subtitle": "1 prestup · Condor",
-   "url": "https://www.facebook.com/1392156887321744_122123086983538174",
-   "image": "img/905.jpg",
-   "added": "2026-12-19T12:30:58+00:00"
   }
  ]
 }
