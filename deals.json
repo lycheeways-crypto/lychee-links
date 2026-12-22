@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-22T12:31:00+00:00",
+ "updated": "2026-12-22T13:00:57+00:00",
  "deals": [
+  {
+   "id": "952",
+   "city": "Shymkent",
+   "from": "z Prahy",
+   "price": "143 €",
+   "dates": "22. 1. – 19. 2. 2027",
+   "subtitle": "1 prestup · Pegasus",
+   "url": "https://www.facebook.com/1392156887321744_122123910129538174",
+   "image": "img/952.jpg",
+   "added": "2026-12-22T13:00:57+00:00"
+  },
   {
    "id": "951",
    "city": "Muscat",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123273871538174",
    "image": "img/907.jpg",
    "added": "2026-12-20T07:30:56+00:00"
-  },
-  {
-   "id": "906",
-   "city": "Seattle",
-   "from": "z Prahy",
-   "price": "524 €",
-   "dates": "30. 3. – 7. 4. 2027",
-   "subtitle": "1 prestup · Condor",
-   "url": "https://www.facebook.com/1392156887321744_122123092611538174",
-   "image": "img/906.jpg",
-   "added": "2026-12-19T13:00:58+00:00"
   }
  ]
 }
