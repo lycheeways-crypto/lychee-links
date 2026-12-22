@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-22T13:00:57+00:00",
+ "updated": "2026-12-22T13:30:59+00:00",
  "deals": [
+  {
+   "id": "953",
+   "city": "Miami",
+   "from": "z Viedne",
+   "price": "523 €",
+   "dates": "8. 3. – 24. 3. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122123917611538174",
+   "image": "img/953.jpg",
+   "added": "2026-12-22T13:30:59+00:00"
+  },
   {
    "id": "952",
    "city": "Shymkent",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123277363538174",
    "image": "img/909.jpg",
    "added": "2026-12-20T08:00:56+00:00"
-  },
-  {
-   "id": "907",
-   "city": "Palermo",
-   "from": "z Bratislavy",
-   "price": "19 €",
-   "dates": "10. 1. – 14. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122123273871538174",
-   "image": "img/907.jpg",
-   "added": "2026-12-20T07:30:56+00:00"
   }
  ]
 }
