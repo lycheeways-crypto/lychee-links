@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-22T10:31:02+00:00",
+ "updated": "2026-12-22T11:00:59+00:00",
  "deals": [
+  {
+   "id": "947",
+   "city": "Peking",
+   "from": "z Viedne",
+   "price": "570 €",
+   "dates": "12. 5. – 31. 5. 2027",
+   "subtitle": "2 prestupy · Finnair",
+   "url": "https://www.facebook.com/1392156887321744_122123880255538174",
+   "image": "img/947.jpg",
+   "added": "2026-12-22T11:00:59+00:00"
+  },
   {
    "id": "946",
    "city": "Taipej",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123069847538174",
    "image": "img/903.jpg",
    "added": "2026-12-19T11:30:55+00:00"
-  },
-  {
-   "id": "900",
-   "city": "Bombaj",
-   "from": "z Bratislavy",
-   "price": "569 €",
-   "dates": "21. 4. – 27. 4. 2027",
-   "subtitle": "3 prestupy · Pegasus",
-   "url": "https://www.facebook.com/1392156887321744_122123065527538174",
-   "image": "img/900.jpg",
-   "added": "2026-12-19T11:01:02+00:00"
   }
  ]
 }
