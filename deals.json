@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T11:30:59+00:00",
+ "updated": "2026-12-23T12:01:00+00:00",
  "deals": [
+  {
+   "id": "966",
+   "city": "Shenzhen",
+   "from": "z Prahy",
+   "price": "647 €",
+   "dates": "12. 5. – 31. 5. 2027",
+   "subtitle": "1 prestup · Emirates",
+   "url": "https://www.facebook.com/1392156887321744_122124162771538174",
+   "image": "img/966.jpg",
+   "added": "2026-12-23T12:01:00+00:00"
+  },
   {
    "id": "965",
    "city": "Soul",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123556561538174",
    "image": "img/925.jpg",
    "added": "2026-12-21T09:00:57+00:00"
-  },
-  {
-   "id": "924",
-   "city": "Gdansk",
-   "from": "z Prahy",
-   "price": "35 €",
-   "dates": "16. 1. – 18. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122123552427538174",
-   "image": "img/924.jpg",
-   "added": "2026-12-21T08:30:58+00:00"
   }
  ]
 }
