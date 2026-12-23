@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T08:01:05+00:00",
+ "updated": "2026-12-23T08:30:59+00:00",
  "deals": [
+  {
+   "id": "957",
+   "city": "Skopje",
+   "from": "z Bratislavy",
+   "price": "23 €",
+   "dates": "24. 1. – 26. 1. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122124107997538174",
+   "image": "img/957.jpg",
+   "added": "2026-12-23T08:30:59+00:00"
+  },
   {
    "id": "956",
    "city": "Malaga",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123296293538174",
    "image": "img/914.jpg",
    "added": "2026-12-20T09:30:56+00:00"
-  },
-  {
-   "id": "911",
-   "city": "Kodaň",
-   "from": "z Budapešti",
-   "price": "32 €",
-   "dates": "22. 1. – 25. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122123290857538174",
-   "image": "img/911.jpg",
-   "added": "2026-12-20T09:00:56+00:00"
   }
  ]
 }
