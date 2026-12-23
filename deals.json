@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T14:00:56+00:00",
+ "updated": "2026-12-23T14:31:04+00:00",
  "deals": [
+  {
+   "id": "973",
+   "city": "Boston",
+   "from": "z Viedne",
+   "price": "488 €",
+   "dates": "22. 3. – 30. 3. 2027",
+   "subtitle": "1 prestup · Aer Lingus",
+   "url": "https://www.facebook.com/1392156887321744_122124194769538174",
+   "image": "img/973.jpg",
+   "added": "2026-12-23T14:31:04+00:00"
+  },
   {
    "id": "972",
    "city": "New York",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123586591538174",
    "image": "img/936.jpg",
    "added": "2026-12-21T11:30:58+00:00"
-  },
-  {
-   "id": "935",
-   "city": "Astana",
-   "from": "z Bratislavy",
-   "price": "137 €",
-   "dates": "5. 2. – 15. 2. 2027",
-   "subtitle": "1 prestup · Pegasus",
-   "url": "https://www.facebook.com/1392156887321744_122123578569538174",
-   "image": "img/935.jpg",
-   "added": "2026-12-21T11:00:58+00:00"
   }
  ]
 }
