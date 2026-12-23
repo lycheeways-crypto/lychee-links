@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T13:30:59+00:00",
+ "updated": "2026-12-23T14:00:56+00:00",
  "deals": [
+  {
+   "id": "972",
+   "city": "New York",
+   "from": "z Budapešti",
+   "price": "501 €",
+   "dates": "29. 4. – 6. 5. 2027",
+   "subtitle": "1 prestup · Finnair",
+   "url": "https://www.facebook.com/1392156887321744_122124187587538174",
+   "image": "img/972.jpg",
+   "added": "2026-12-23T14:00:56+00:00"
+  },
   {
    "id": "971",
    "city": "Baku",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123578569538174",
    "image": "img/935.jpg",
    "added": "2026-12-21T11:00:58+00:00"
-  },
-  {
-   "id": "932",
-   "city": "Šanghaj",
-   "from": "z Budapešti",
-   "price": "560 €",
-   "dates": "1. 4. – 8. 4. 2027",
-   "subtitle": "Priamy let",
-   "url": "https://www.facebook.com/1392156887321744_122123573943538174",
-   "image": "img/932.jpg",
-   "added": "2026-12-21T10:30:56+00:00"
   }
  ]
 }
