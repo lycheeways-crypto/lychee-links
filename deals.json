@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T09:30:57+00:00",
+ "updated": "2026-12-23T10:01:22+00:00",
  "deals": [
+  {
+   "id": "960",
+   "city": "Gdansk",
+   "from": "z Budapešti",
+   "price": "32 €",
+   "dates": "18. 1. – 24. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122124124725538174",
+   "image": "img/960.jpg",
+   "added": "2026-12-23T10:01:22+00:00"
+  },
   {
    "id": "959",
    "city": "Turín",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123315259538174",
    "image": "img/917.jpg",
    "added": "2026-12-20T11:00:58+00:00"
-  },
-  {
-   "id": "916",
-   "city": "Soul",
-   "from": "z Budapešti",
-   "price": "512 €",
-   "dates": "8. 3. – 22. 3. 2027",
-   "subtitle": "2 prestupy",
-   "url": "https://www.facebook.com/1392156887321744_122123310849538174",
-   "image": "img/916.jpg",
-   "added": "2026-12-20T10:30:55+00:00"
   }
  ]
 }
