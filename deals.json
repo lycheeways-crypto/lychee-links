@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T10:01:22+00:00",
+ "updated": "2026-12-23T10:31:03+00:00",
  "deals": [
+  {
+   "id": "961",
+   "city": "Singapur",
+   "from": "z Viedne",
+   "price": "537 €",
+   "dates": "21. 4. – 27. 4. 2027",
+   "subtitle": "1 prestup · Finnair",
+   "url": "https://www.facebook.com/1392156887321744_122124131169538174",
+   "image": "img/961.jpg",
+   "added": "2026-12-23T10:31:03+00:00"
+  },
   {
    "id": "960",
    "city": "Gdansk",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123543823538174",
    "image": "img/922.jpg",
    "added": "2026-12-21T07:30:56+00:00"
-  },
-  {
-   "id": "917",
-   "city": "Šanghaj",
-   "from": "z Viedne",
-   "price": "550 €",
-   "dates": "10. 5. – 28. 5. 2027",
-   "subtitle": "1 prestup · Finnair",
-   "url": "https://www.facebook.com/1392156887321744_122123315259538174",
-   "image": "img/917.jpg",
-   "added": "2026-12-20T11:00:58+00:00"
   }
  ]
 }
