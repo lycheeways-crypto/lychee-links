@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T10:31:03+00:00",
+ "updated": "2026-12-23T11:00:57+00:00",
  "deals": [
+  {
+   "id": "964",
+   "city": "Dakar",
+   "from": "z Prahy",
+   "price": "482 €",
+   "dates": "16. 3. – 24. 3. 2027",
+   "subtitle": "2 prestupy",
+   "url": "https://www.facebook.com/1392156887321744_122124147561538174",
+   "image": "img/964.jpg",
+   "added": "2026-12-23T11:00:57+00:00"
+  },
   {
    "id": "961",
    "city": "Singapur",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123547087538174",
    "image": "img/923.jpg",
    "added": "2026-12-21T08:01:00+00:00"
-  },
-  {
-   "id": "922",
-   "city": "Varna",
-   "from": "z Bratislavy",
-   "price": "22 €",
-   "dates": "17. 1. – 21. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122123543823538174",
-   "image": "img/922.jpg",
-   "added": "2026-12-21T07:30:56+00:00"
   }
  ]
 }
