@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T12:01:00+00:00",
+ "updated": "2026-12-23T12:31:20+00:00",
  "deals": [
+  {
+   "id": "967",
+   "city": "Guangzhou",
+   "from": "z Budapešti",
+   "price": "574 €",
+   "dates": "12. 5. – 31. 5. 2027",
+   "subtitle": "1 prestup · Air China",
+   "url": "https://www.facebook.com/1392156887321744_122124168789538174",
+   "image": "img/967.jpg",
+   "added": "2026-12-23T12:31:20+00:00"
+  },
   {
    "id": "966",
    "city": "Shenzhen",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123562969538174",
    "image": "img/929.jpg",
    "added": "2026-12-21T09:31:09+00:00"
-  },
-  {
-   "id": "925",
-   "city": "Varšava",
-   "from": "z Budapešti",
-   "price": "32 €",
-   "dates": "8. 1. – 11. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122123556561538174",
-   "image": "img/925.jpg",
-   "added": "2026-12-21T09:00:57+00:00"
   }
  ]
 }
