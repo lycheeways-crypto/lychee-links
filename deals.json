@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T08:30:59+00:00",
+ "updated": "2026-12-24T09:00:55+00:00",
  "deals": [
+  {
+   "id": "980",
+   "city": "Marakéš",
+   "from": "z Bratislavy",
+   "price": "83 €",
+   "dates": "22. 1. – 31. 1. 2027",
+   "subtitle": "1 prestup · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122124367893538174",
+   "image": "img/980.jpg",
+   "added": "2026-12-24T09:00:55+00:00"
+  },
   {
    "id": "979",
    "city": "Singapur",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123853303538174",
    "image": "img/939.jpg",
    "added": "2026-12-22T08:31:02+00:00"
-  },
-  {
-   "id": "927",
-   "city": "Ho Či Minovo Mesto",
-   "from": "z Viedne",
-   "price": "564 €",
-   "dates": "22. 5. – 2. 6. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122123610111538174",
-   "image": "img/927.jpg",
-   "added": "2026-12-21T13:01:01+00:00"
   }
  ]
 }
