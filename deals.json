@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T14:31:04+00:00",
+ "updated": "2026-12-24T07:30:58+00:00",
  "deals": [
+  {
+   "id": "976",
+   "city": "Oslo",
+   "from": "z Bratislavy",
+   "price": "49 €",
+   "dates": "18. 1. – 22. 1. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122124344253538174",
+   "image": "img/976.jpg",
+   "added": "2026-12-24T07:30:58+00:00"
+  },
   {
    "id": "973",
    "city": "Boston",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123597031538174",
    "image": "img/937.jpg",
    "added": "2026-12-21T12:01:13+00:00"
-  },
-  {
-   "id": "936",
-   "city": "Vancouver",
-   "from": "z Prahy",
-   "price": "471 €",
-   "dates": "2. 5. – 10. 5. 2027",
-   "subtitle": "1 prestup · Condor",
-   "url": "https://www.facebook.com/1392156887321744_122123586591538174",
-   "image": "img/936.jpg",
-   "added": "2026-12-21T11:30:58+00:00"
   }
  ]
 }
