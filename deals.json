@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T07:30:58+00:00",
+ "updated": "2026-12-24T08:00:57+00:00",
  "deals": [
+  {
+   "id": "978",
+   "city": "Neapol",
+   "from": "z Bratislavy",
+   "price": "36 €",
+   "dates": "11. 1. – 14. 1. 2027",
+   "subtitle": "Priamy let",
+   "url": "https://www.facebook.com/1392156887321744_122124350157538174",
+   "image": "img/978.jpg",
+   "added": "2026-12-24T08:00:57+00:00"
+  },
   {
    "id": "976",
    "city": "Oslo",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123602791538174",
    "image": "img/930.jpg",
    "added": "2026-12-21T12:31:00+00:00"
-  },
-  {
-   "id": "937",
-   "city": "Los Angeles",
-   "from": "z Prahy",
-   "price": "607 €",
-   "dates": "16. 4. – 20. 4. 2027",
-   "subtitle": "1 prestup · SAS",
-   "url": "https://www.facebook.com/1392156887321744_122123597031538174",
-   "image": "img/937.jpg",
-   "added": "2026-12-21T12:01:13+00:00"
   }
  ]
 }
