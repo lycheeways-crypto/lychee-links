@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T12:00:58+00:00",
+ "updated": "2026-12-24T12:30:58+00:00",
  "deals": [
+  {
+   "id": "990",
+   "city": "Dallas",
+   "from": "z Viedne",
+   "price": "527 €",
+   "dates": "8. 3. – 24. 3. 2027",
+   "subtitle": "2 prestupy · SAS",
+   "url": "https://www.facebook.com/1392156887321744_122124405567538174",
+   "image": "img/990.jpg",
+   "added": "2026-12-24T12:30:58+00:00"
+  },
   {
    "id": "989",
    "city": "New York",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123893635538174",
    "image": "img/949.jpg",
    "added": "2026-12-22T12:01:01+00:00"
-  },
-  {
-   "id": "948",
-   "city": "Macau",
-   "from": "z Budapešti",
-   "price": "530 €",
-   "dates": "2. 3. – 15. 3. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122123888043538174",
-   "image": "img/948.jpg",
-   "added": "2026-12-22T11:31:02+00:00"
   }
  ]
 }
