@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T09:00:55+00:00",
+ "updated": "2026-12-24T09:31:13+00:00",
  "deals": [
+  {
+   "id": "982",
+   "city": "Casablanca",
+   "from": "z Budapešti",
+   "price": "160 €",
+   "dates": "8. 2. – 15. 2. 2027",
+   "subtitle": "2 prestupy · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122124372477538174",
+   "image": "img/982.jpg",
+   "added": "2026-12-24T09:31:13+00:00"
+  },
   {
    "id": "980",
    "city": "Marakéš",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123858457538174",
    "image": "img/940.jpg",
    "added": "2026-12-22T09:00:58+00:00"
-  },
-  {
-   "id": "939",
-   "city": "Miláno",
-   "from": "z Bratislavy",
-   "price": "27 €",
-   "dates": "11. 2. – 13. 2. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122123853303538174",
-   "image": "img/939.jpg",
-   "added": "2026-12-22T08:31:02+00:00"
   }
  ]
 }
