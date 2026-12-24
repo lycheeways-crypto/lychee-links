@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T09:31:13+00:00",
+ "updated": "2026-12-24T10:00:56+00:00",
  "deals": [
+  {
+   "id": "983",
+   "city": "Hongkong",
+   "from": "z Viedne",
+   "price": "603 €",
+   "dates": "16. 4. – 2. 5. 2027",
+   "subtitle": "1 prestup · Air China",
+   "url": "https://www.facebook.com/1392156887321744_122124376947538174",
+   "image": "img/983.jpg",
+   "added": "2026-12-24T10:00:56+00:00"
+  },
   {
    "id": "982",
    "city": "Casablanca",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123863983538174",
    "image": "img/942.jpg",
    "added": "2026-12-22T09:31:02+00:00"
-  },
-  {
-   "id": "940",
-   "city": "Edinburgh",
-   "from": "z Viedne",
-   "price": "53 €",
-   "dates": "18. 1. – 25. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122123858457538174",
-   "image": "img/940.jpg",
-   "added": "2026-12-22T09:00:58+00:00"
   }
  ]
 }
