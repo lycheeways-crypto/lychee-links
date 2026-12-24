@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T11:31:01+00:00",
+ "updated": "2026-12-24T12:00:58+00:00",
  "deals": [
+  {
+   "id": "989",
+   "city": "New York",
+   "from": "z Prahy",
+   "price": "444 €",
+   "dates": "15. 3. – 21. 3. 2027",
+   "subtitle": "1 prestup · Condor",
+   "url": "https://www.facebook.com/1392156887321744_122124400335538174",
+   "image": "img/989.jpg",
+   "added": "2026-12-24T12:00:58+00:00"
+  },
   {
    "id": "988",
    "city": "Jerevan",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123888043538174",
    "image": "img/948.jpg",
    "added": "2026-12-22T11:31:02+00:00"
-  },
-  {
-   "id": "947",
-   "city": "Peking",
-   "from": "z Viedne",
-   "price": "570 €",
-   "dates": "12. 5. – 31. 5. 2027",
-   "subtitle": "2 prestupy · Finnair",
-   "url": "https://www.facebook.com/1392156887321744_122123880255538174",
-   "image": "img/947.jpg",
-   "added": "2026-12-22T11:00:59+00:00"
   }
  ]
 }
