@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T11:00:56+00:00",
+ "updated": "2026-12-25T11:31:00+00:00",
  "deals": [
+  {
+   "id": "1002",
+   "city": "Dillí",
+   "from": "z Budapešti",
+   "price": "576 €",
+   "dates": "30. 3. – 13. 4. 2027",
+   "subtitle": "2 prestupy · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122124689919538174",
+   "image": "img/1002.jpg",
+   "added": "2026-12-25T11:31:00+00:00"
+  },
   {
    "id": "1001",
    "city": "Kunming",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124147561538174",
    "image": "img/964.jpg",
    "added": "2026-12-23T11:00:57+00:00"
-  },
-  {
-   "id": "961",
-   "city": "Singapur",
-   "from": "z Viedne",
-   "price": "537 €",
-   "dates": "21. 4. – 27. 4. 2027",
-   "subtitle": "1 prestup · Finnair",
-   "url": "https://www.facebook.com/1392156887321744_122124131169538174",
-   "image": "img/961.jpg",
-   "added": "2026-12-23T10:31:03+00:00"
   }
  ]
 }
