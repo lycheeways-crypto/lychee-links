@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T12:30:58+00:00",
+ "updated": "2026-12-25T13:06:56+00:00",
  "deals": [
+  {
+   "id": "1006",
+   "city": "New York",
+   "from": "z Bratislavy",
+   "price": "565 €",
+   "dates": "22. 4. – 28. 4. 2027",
+   "subtitle": "2 prestupy · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122124710115538174",
+   "image": "img/1006.jpg",
+   "added": "2026-12-25T13:06:56+00:00"
+  },
   {
    "id": "1005",
    "city": "San Jose Del Cabo",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124168789538174",
    "image": "img/967.jpg",
    "added": "2026-12-23T12:31:20+00:00"
-  },
-  {
-   "id": "966",
-   "city": "Shenzhen",
-   "from": "z Prahy",
-   "price": "647 €",
-   "dates": "12. 5. – 31. 5. 2027",
-   "subtitle": "1 prestup · Emirates",
-   "url": "https://www.facebook.com/1392156887321744_122124162771538174",
-   "image": "img/966.jpg",
-   "added": "2026-12-23T12:01:00+00:00"
   }
  ]
 }
