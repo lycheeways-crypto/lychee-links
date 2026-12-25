@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T12:01:00+00:00",
+ "updated": "2026-12-25T12:30:58+00:00",
  "deals": [
+  {
+   "id": "1005",
+   "city": "San Jose Del Cabo",
+   "from": "z Viedne",
+   "price": "567 €",
+   "dates": "12. 3. – 26. 3. 2027",
+   "subtitle": "1 prestup · Condor",
+   "url": "https://www.facebook.com/1392156887321744_122124702753538174",
+   "image": "img/1005.jpg",
+   "added": "2026-12-25T12:30:58+00:00"
+  },
   {
    "id": "1004",
    "city": "Jerevan",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124162771538174",
    "image": "img/966.jpg",
    "added": "2026-12-23T12:01:00+00:00"
-  },
-  {
-   "id": "965",
-   "city": "Soul",
-   "from": "z Viedne",
-   "price": "572 €",
-   "dates": "6. 5. – 11. 5. 2027",
-   "subtitle": "1 prestup · Air China",
-   "url": "https://www.facebook.com/1392156887321744_122124155841538174",
-   "image": "img/965.jpg",
-   "added": "2026-12-23T11:30:59+00:00"
   }
  ]
 }
