@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T12:30:58+00:00",
+ "updated": "2026-12-25T06:30:57+00:00",
  "deals": [
+  {
+   "id": "991",
+   "city": "Pisa",
+   "from": "z Budapešti",
+   "price": "34 €",
+   "dates": "22. 1. – 24. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122124605079538174",
+   "image": "img/991.jpg",
+   "added": "2026-12-25T06:30:57+00:00"
+  },
   {
    "id": "990",
    "city": "Dallas",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123900607538174",
    "image": "img/951.jpg",
    "added": "2026-12-22T12:31:00+00:00"
-  },
-  {
-   "id": "949",
-   "city": "Malé",
-   "from": "z Viedne",
-   "price": "571 €",
-   "dates": "16. 4. – 27. 4. 2027",
-   "subtitle": "1 prestup · Etihad",
-   "url": "https://www.facebook.com/1392156887321744_122123893635538174",
-   "image": "img/949.jpg",
-   "added": "2026-12-22T12:01:01+00:00"
   }
  ]
 }
