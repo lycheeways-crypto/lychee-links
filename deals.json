@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T07:30:58+00:00",
+ "updated": "2026-12-25T08:00:58+00:00",
  "deals": [
+  {
+   "id": "994",
+   "city": "Malaga",
+   "from": "z Košíc",
+   "price": "42 €",
+   "dates": "21. 1. – 29. 1. 2027",
+   "subtitle": "Späť do Bratislavy · Priamy let",
+   "url": "https://www.facebook.com/1392156887321744_122124646563538174",
+   "image": "img/994.jpg",
+   "added": "2026-12-25T08:00:58+00:00"
+  },
   {
    "id": "993",
    "city": "Londýn",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123924523538174",
    "image": "img/954.jpg",
    "added": "2026-12-22T14:00:58+00:00"
-  },
-  {
-   "id": "953",
-   "city": "Miami",
-   "from": "z Viedne",
-   "price": "523 €",
-   "dates": "8. 3. – 24. 3. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122123917611538174",
-   "image": "img/953.jpg",
-   "added": "2026-12-22T13:30:59+00:00"
   }
  ]
 }
