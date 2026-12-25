@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T07:00:57+00:00",
+ "updated": "2026-12-25T07:30:58+00:00",
  "deals": [
+  {
+   "id": "993",
+   "city": "Londýn",
+   "from": "z Viedne",
+   "price": "53 €",
+   "dates": "8. 2. – 10. 2. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122124639045538174",
+   "image": "img/993.jpg",
+   "added": "2026-12-25T07:30:58+00:00"
+  },
   {
    "id": "992",
    "city": "Miláno",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122123917611538174",
    "image": "img/953.jpg",
    "added": "2026-12-22T13:30:59+00:00"
-  },
-  {
-   "id": "952",
-   "city": "Shymkent",
-   "from": "z Prahy",
-   "price": "143 €",
-   "dates": "22. 1. – 19. 2. 2027",
-   "subtitle": "1 prestup · Pegasus",
-   "url": "https://www.facebook.com/1392156887321744_122123910129538174",
-   "image": "img/952.jpg",
-   "added": "2026-12-22T13:00:57+00:00"
   }
  ]
 }
