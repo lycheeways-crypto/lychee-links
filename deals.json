@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T10:31:02+00:00",
+ "updated": "2026-12-25T11:00:56+00:00",
  "deals": [
+  {
+   "id": "1001",
+   "city": "Kunming",
+   "from": "z Budapešti",
+   "price": "667 €",
+   "dates": "7. 4. – 21. 4. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122124682803538174",
+   "image": "img/1001.jpg",
+   "added": "2026-12-25T11:00:56+00:00"
+  },
   {
    "id": "1000",
    "city": "Peking",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124131169538174",
    "image": "img/961.jpg",
    "added": "2026-12-23T10:31:03+00:00"
-  },
-  {
-   "id": "960",
-   "city": "Gdansk",
-   "from": "z Budapešti",
-   "price": "32 €",
-   "dates": "18. 1. – 24. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122124124725538174",
-   "image": "img/960.jpg",
-   "added": "2026-12-23T10:01:22+00:00"
   }
  ]
 }
