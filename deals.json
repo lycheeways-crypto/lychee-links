@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T09:01:00+00:00",
+ "updated": "2026-12-25T09:30:59+00:00",
  "deals": [
+  {
+   "id": "997",
+   "city": "Kapské Mesto",
+   "from": "z Viedne",
+   "price": "578 €",
+   "dates": "14. 3. – 21. 3. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122124664629538174",
+   "image": "img/997.jpg",
+   "added": "2026-12-25T09:30:59+00:00"
+  },
   {
    "id": "996",
    "city": "Hanoj",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124113319538174",
    "image": "img/958.jpg",
    "added": "2026-12-23T09:01:00+00:00"
-  },
-  {
-   "id": "957",
-   "city": "Skopje",
-   "from": "z Bratislavy",
-   "price": "23 €",
-   "dates": "24. 1. – 26. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122124107997538174",
-   "image": "img/957.jpg",
-   "added": "2026-12-23T08:30:59+00:00"
   }
  ]
 }
