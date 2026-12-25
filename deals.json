@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T09:30:59+00:00",
+ "updated": "2026-12-25T10:00:59+00:00",
  "deals": [
+  {
+   "id": "998",
+   "city": "Zanzibar",
+   "from": "z Bratislavy",
+   "price": "640 €",
+   "dates": "18. 1. – 24. 1. 2027",
+   "subtitle": "2 prestupy · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122124669069538174",
+   "image": "img/998.jpg",
+   "added": "2026-12-25T10:00:59+00:00"
+  },
   {
    "id": "997",
    "city": "Kapské Mesto",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124119169538174",
    "image": "img/959.jpg",
    "added": "2026-12-23T09:30:57+00:00"
-  },
-  {
-   "id": "958",
-   "city": "Tuzla",
-   "from": "z Bratislavy",
-   "price": "43 €",
-   "dates": "5. 1. – 7. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122124113319538174",
-   "image": "img/958.jpg",
-   "added": "2026-12-23T09:01:00+00:00"
   }
  ]
 }
