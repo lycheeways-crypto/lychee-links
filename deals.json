@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T11:31:00+00:00",
+ "updated": "2026-12-25T12:01:00+00:00",
  "deals": [
+  {
+   "id": "1004",
+   "city": "Jerevan",
+   "from": "z Košíc",
+   "price": "123 €",
+   "dates": "21. 1. – 7. 2. 2027",
+   "subtitle": "1 prestup · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122124696765538174",
+   "image": "img/1004.jpg",
+   "added": "2026-12-25T12:01:00+00:00"
+  },
   {
    "id": "1002",
    "city": "Dillí",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124155841538174",
    "image": "img/965.jpg",
    "added": "2026-12-23T11:30:59+00:00"
-  },
-  {
-   "id": "964",
-   "city": "Dakar",
-   "from": "z Prahy",
-   "price": "482 €",
-   "dates": "16. 3. – 24. 3. 2027",
-   "subtitle": "2 prestupy",
-   "url": "https://www.facebook.com/1392156887321744_122124147561538174",
-   "image": "img/964.jpg",
-   "added": "2026-12-23T11:00:57+00:00"
   }
  ]
 }
