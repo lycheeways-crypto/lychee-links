@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T13:06:56+00:00",
+ "updated": "2026-12-25T13:31:01+00:00",
  "deals": [
+  {
+   "id": "1007",
+   "city": "Seattle",
+   "from": "z Viedne",
+   "price": "643 €",
+   "dates": "16. 5. – 28. 5. 2027",
+   "subtitle": "1 prestup · Condor",
+   "url": "https://www.facebook.com/1392156887321744_122124714999538174",
+   "image": "img/1007.jpg",
+   "added": "2026-12-25T13:31:01+00:00"
+  },
   {
    "id": "1006",
    "city": "New York",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124175413538174",
    "image": "img/968.jpg",
    "added": "2026-12-23T13:01:01+00:00"
-  },
-  {
-   "id": "967",
-   "city": "Guangzhou",
-   "from": "z Budapešti",
-   "price": "574 €",
-   "dates": "12. 5. – 31. 5. 2027",
-   "subtitle": "1 prestup · Air China",
-   "url": "https://www.facebook.com/1392156887321744_122124168789538174",
-   "image": "img/967.jpg",
-   "added": "2026-12-23T12:31:20+00:00"
   }
  ]
 }
