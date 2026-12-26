@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T15:05:29+00:00",
+ "updated": "2026-12-26T15:30:59+00:00",
  "deals": [
+  {
+   "id": "1012",
+   "city": "Tirana",
+   "from": "z Prahy",
+   "price": "32 €",
+   "dates": "24. 1. – 28. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122124965169538174",
+   "image": "img/1012.jpg",
+   "added": "2026-12-26T15:30:59+00:00"
+  },
   {
    "id": "1011",
    "city": "Norimberg",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124350157538174",
    "image": "img/978.jpg",
    "added": "2026-12-24T08:00:57+00:00"
-  },
-  {
-   "id": "976",
-   "city": "Oslo",
-   "from": "z Bratislavy",
-   "price": "49 €",
-   "dates": "18. 1. – 22. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122124344253538174",
-   "image": "img/976.jpg",
-   "added": "2026-12-24T07:30:58+00:00"
   }
  ]
 }
