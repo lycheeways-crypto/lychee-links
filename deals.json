@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T20:31:00+00:00",
+ "updated": "2026-12-26T21:00:56+00:00",
  "deals": [
+  {
+   "id": "1023",
+   "city": "San Francisco",
+   "from": "z Budapešti",
+   "price": "662 €",
+   "dates": "13. 5. – 23. 5. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122125030539538174",
+   "image": "img/1023.jpg",
+   "added": "2026-12-26T21:00:56+00:00"
+  },
   {
    "id": "1022",
    "city": "Toronto",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124634947538174",
    "image": "img/992.jpg",
    "added": "2026-12-25T07:00:57+00:00"
-  },
-  {
-   "id": "991",
-   "city": "Pisa",
-   "from": "z Budapešti",
-   "price": "34 €",
-   "dates": "22. 1. – 24. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122124605079538174",
-   "image": "img/991.jpg",
-   "added": "2026-12-25T06:30:57+00:00"
   }
  ]
 }
