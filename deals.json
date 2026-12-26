@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T14:00:59+00:00",
+ "updated": "2026-12-26T14:31:07+00:00",
  "deals": [
+  {
+   "id": "1010",
+   "city": "Vilnius",
+   "from": "z Prahy",
+   "price": "49 €",
+   "dates": "18. 2. – 21. 2. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122124952605538174",
+   "image": "img/1010.jpg",
+   "added": "2026-12-26T14:31:07+00:00"
+  },
   {
    "id": "1009",
    "city": "Bucharest",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124194769538174",
    "image": "img/973.jpg",
    "added": "2026-12-23T14:31:04+00:00"
-  },
-  {
-   "id": "972",
-   "city": "New York",
-   "from": "z Budapešti",
-   "price": "501 €",
-   "dates": "29. 4. – 6. 5. 2027",
-   "subtitle": "1 prestup · Finnair",
-   "url": "https://www.facebook.com/1392156887321744_122124187587538174",
-   "image": "img/972.jpg",
-   "added": "2026-12-23T14:00:56+00:00"
   }
  ]
 }
