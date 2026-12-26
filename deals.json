@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T18:31:03+00:00",
+ "updated": "2026-12-26T19:01:02+00:00",
  "deals": [
+  {
+   "id": "1019",
+   "city": "Kuwait City",
+   "from": "z Budapešti",
+   "price": "212 €",
+   "dates": "15. 3. – 22. 3. 2027",
+   "subtitle": "1 prestup · Pegasus",
+   "url": "https://www.facebook.com/1392156887321744_122125013397538174",
+   "image": "img/1019.jpg",
+   "added": "2026-12-26T19:01:02+00:00"
+  },
   {
    "id": "1018",
    "city": "Dillí",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124395469538174",
    "image": "img/988.jpg",
    "added": "2026-12-24T11:31:01+00:00"
-  },
-  {
-   "id": "985",
-   "city": "Šanghaj",
-   "from": "z Prahy",
-   "price": "635 €",
-   "dates": "12. 5. – 31. 5. 2027",
-   "subtitle": "1 prestup · Swiss",
-   "url": "https://www.facebook.com/1392156887321744_122124388827538174",
-   "image": "img/985.jpg",
-   "added": "2026-12-24T11:01:02+00:00"
   }
  ]
 }
