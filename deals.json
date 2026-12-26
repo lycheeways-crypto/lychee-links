@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T16:31:01+00:00",
+ "updated": "2026-12-26T17:00:56+00:00",
  "deals": [
+  {
+   "id": "1015",
+   "city": "Maurícius",
+   "from": "z Viedne",
+   "price": "563 €",
+   "dates": "24. 4. – 7. 5. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122124994725538174",
+   "image": "img/1015.jpg",
+   "added": "2026-12-26T17:00:56+00:00"
+  },
   {
    "id": "1014",
    "city": "Agadir",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124372477538174",
    "image": "img/982.jpg",
    "added": "2026-12-24T09:31:13+00:00"
-  },
-  {
-   "id": "980",
-   "city": "Marakéš",
-   "from": "z Bratislavy",
-   "price": "83 €",
-   "dates": "22. 1. – 31. 1. 2027",
-   "subtitle": "1 prestup · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122124367893538174",
-   "image": "img/980.jpg",
-   "added": "2026-12-24T09:00:55+00:00"
   }
  ]
 }
