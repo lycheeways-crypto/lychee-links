@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T15:30:59+00:00",
+ "updated": "2026-12-26T16:00:56+00:00",
  "deals": [
+  {
+   "id": "1013",
+   "city": "Marakéš",
+   "from": "z Budapešti",
+   "price": "68 €",
+   "dates": "9. 1. – 14. 1. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122124980925538174",
+   "image": "img/1013.jpg",
+   "added": "2026-12-26T16:00:56+00:00"
+  },
   {
    "id": "1012",
    "city": "Tirana",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124361461538174",
    "image": "img/979.jpg",
    "added": "2026-12-24T08:30:59+00:00"
-  },
-  {
-   "id": "978",
-   "city": "Neapol",
-   "from": "z Bratislavy",
-   "price": "36 €",
-   "dates": "11. 1. – 14. 1. 2027",
-   "subtitle": "Priamy let",
-   "url": "https://www.facebook.com/1392156887321744_122124350157538174",
-   "image": "img/978.jpg",
-   "added": "2026-12-24T08:00:57+00:00"
   }
  ]
 }
