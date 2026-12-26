@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T14:31:07+00:00",
+ "updated": "2026-12-26T15:05:29+00:00",
  "deals": [
+  {
+   "id": "1011",
+   "city": "Norimberg",
+   "from": "z Budapešti",
+   "price": "42 €",
+   "dates": "22. 1. – 29. 1. 2027",
+   "subtitle": "Priamy let",
+   "url": "https://www.facebook.com/1392156887321744_122124959433538174",
+   "image": "img/1011.jpg",
+   "added": "2026-12-26T15:05:29+00:00"
+  },
   {
    "id": "1010",
    "city": "Vilnius",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124344253538174",
    "image": "img/976.jpg",
    "added": "2026-12-24T07:30:58+00:00"
-  },
-  {
-   "id": "973",
-   "city": "Boston",
-   "from": "z Viedne",
-   "price": "488 €",
-   "dates": "22. 3. – 30. 3. 2027",
-   "subtitle": "1 prestup · Aer Lingus",
-   "url": "https://www.facebook.com/1392156887321744_122124194769538174",
-   "image": "img/973.jpg",
-   "added": "2026-12-23T14:31:04+00:00"
   }
  ]
 }
