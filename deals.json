@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T18:01:01+00:00",
+ "updated": "2026-12-26T18:31:03+00:00",
  "deals": [
+  {
+   "id": "1018",
+   "city": "Dillí",
+   "from": "z Prahy",
+   "price": "468 €",
+   "dates": "28. 3. – 11. 4. 2027",
+   "subtitle": "1 prestup · Etihad",
+   "url": "https://www.facebook.com/1392156887321744_122125009317538174",
+   "image": "img/1018.jpg",
+   "added": "2026-12-26T18:31:03+00:00"
+  },
   {
    "id": "1017",
    "city": "Chongqing",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124388827538174",
    "image": "img/985.jpg",
    "added": "2026-12-24T11:01:02+00:00"
-  },
-  {
-   "id": "984",
-   "city": "Chengdu",
-   "from": "z Budapešti",
-   "price": "552 €",
-   "dates": "12. 5. – 31. 5. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122124383805538174",
-   "image": "img/984.jpg",
-   "added": "2026-12-24T10:30:56+00:00"
   }
  ]
 }
