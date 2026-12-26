@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T13:31:01+00:00",
+ "updated": "2026-12-26T14:00:59+00:00",
  "deals": [
+  {
+   "id": "1009",
+   "city": "Bucharest",
+   "from": "z Prahy",
+   "price": "50 €",
+   "dates": "5. 2. – 7. 2. 2027",
+   "subtitle": "Priamy let · Wizz Air Malta",
+   "url": "https://www.facebook.com/1392156887321744_122124946803538174",
+   "image": "img/1009.jpg",
+   "added": "2026-12-26T14:00:59+00:00"
+  },
   {
    "id": "1008",
    "city": "Memmingen",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124187587538174",
    "image": "img/972.jpg",
    "added": "2026-12-23T14:00:56+00:00"
-  },
-  {
-   "id": "971",
-   "city": "Baku",
-   "from": "z Bratislavy",
-   "price": "66 €",
-   "dates": "20. 1. – 27. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122124181821538174",
-   "image": "img/971.jpg",
-   "added": "2026-12-23T13:30:59+00:00"
   }
  ]
 }
