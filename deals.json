@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T17:00:56+00:00",
+ "updated": "2026-12-26T17:31:24+00:00",
  "deals": [
+  {
+   "id": "1016",
+   "city": "Chengdu",
+   "from": "z Prahy",
+   "price": "689 €",
+   "dates": "12. 5. – 31. 5. 2027",
+   "subtitle": "2 prestupy · Finnair",
+   "url": "https://www.facebook.com/1392156887321744_122124999933538174",
+   "image": "img/1016.jpg",
+   "added": "2026-12-26T17:31:24+00:00"
+  },
   {
    "id": "1015",
    "city": "Maurícius",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124376947538174",
    "image": "img/983.jpg",
    "added": "2026-12-24T10:00:56+00:00"
-  },
-  {
-   "id": "982",
-   "city": "Casablanca",
-   "from": "z Budapešti",
-   "price": "160 €",
-   "dates": "8. 2. – 15. 2. 2027",
-   "subtitle": "2 prestupy · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122124372477538174",
-   "image": "img/982.jpg",
-   "added": "2026-12-24T09:31:13+00:00"
   }
  ]
 }
