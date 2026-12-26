@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T20:01:00+00:00",
+ "updated": "2026-12-26T20:31:00+00:00",
  "deals": [
+  {
+   "id": "1022",
+   "city": "Toronto",
+   "from": "z Budapešti",
+   "price": "565 €",
+   "dates": "3. 3. – 8. 3. 2027",
+   "subtitle": "3 prestupy · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122125026555538174",
+   "image": "img/1022.jpg",
+   "added": "2026-12-26T20:31:00+00:00"
+  },
   {
    "id": "1021",
    "city": "New York",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124605079538174",
    "image": "img/991.jpg",
    "added": "2026-12-25T06:30:57+00:00"
-  },
-  {
-   "id": "990",
-   "city": "Dallas",
-   "from": "z Viedne",
-   "price": "527 €",
-   "dates": "8. 3. – 24. 3. 2027",
-   "subtitle": "2 prestupy · SAS",
-   "url": "https://www.facebook.com/1392156887321744_122124405567538174",
-   "image": "img/990.jpg",
-   "added": "2026-12-24T12:30:58+00:00"
   }
  ]
 }
