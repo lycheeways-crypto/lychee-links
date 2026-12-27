@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T10:30:57+00:00",
+ "updated": "2026-12-27T11:01:01+00:00",
  "deals": [
+  {
+   "id": "1026",
+   "city": "Basel",
+   "from": "z Budapešti",
+   "price": "37 €",
+   "dates": "4. 2. – 8. 2. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122125167621538174",
+   "image": "img/1026.jpg",
+   "added": "2026-12-27T11:01:01+00:00"
+  },
   {
    "id": "1027",
    "city": "Benátky",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124682803538174",
    "image": "img/1001.jpg",
    "added": "2026-12-25T11:00:56+00:00"
-  },
-  {
-   "id": "1000",
-   "city": "Peking",
-   "from": "z Prahy",
-   "price": "626 €",
-   "dates": "2. 4. – 16. 4. 2027",
-   "subtitle": "1 prestup · Etihad",
-   "url": "https://www.facebook.com/1392156887321744_122124674475538174",
-   "image": "img/1000.jpg",
-   "added": "2026-12-25T10:31:02+00:00"
   }
  ]
 }
