@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T11:01:01+00:00",
+ "updated": "2026-12-27T11:30:58+00:00",
  "deals": [
+  {
+   "id": "1025",
+   "city": "Malorka",
+   "from": "z Bratislavy",
+   "price": "88 €",
+   "dates": "13. 2. – 15. 2. 2027",
+   "subtitle": "1 prestup · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122125177143538174",
+   "image": "img/1025.jpg",
+   "added": "2026-12-27T11:30:58+00:00"
+  },
   {
    "id": "1026",
    "city": "Basel",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124689919538174",
    "image": "img/1002.jpg",
    "added": "2026-12-25T11:31:00+00:00"
-  },
-  {
-   "id": "1001",
-   "city": "Kunming",
-   "from": "z Budapešti",
-   "price": "667 €",
-   "dates": "7. 4. – 21. 4. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122124682803538174",
-   "image": "img/1001.jpg",
-   "added": "2026-12-25T11:00:56+00:00"
   }
  ]
 }
