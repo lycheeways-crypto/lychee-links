@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T21:00:56+00:00",
+ "updated": "2026-12-27T07:31:18+00:00",
  "deals": [
+  {
+   "id": "1038",
+   "city": "Ontario",
+   "from": "z Viedne",
+   "price": "655 €",
+   "dates": "23. 4. – 1. 5. 2027",
+   "subtitle": "2 prestupy · British Airways",
+   "url": "https://www.facebook.com/1392156887321744_122125116867538174",
+   "image": "img/1038.jpg",
+   "added": "2026-12-27T07:31:18+00:00"
+  },
   {
    "id": "1023",
    "city": "San Francisco",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124639045538174",
    "image": "img/993.jpg",
    "added": "2026-12-25T07:30:58+00:00"
-  },
-  {
-   "id": "992",
-   "city": "Miláno",
-   "from": "z Viedne",
-   "price": "29 €",
-   "dates": "9. 2. – 13. 2. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122124634947538174",
-   "image": "img/992.jpg",
-   "added": "2026-12-25T07:00:57+00:00"
   }
  ]
 }
