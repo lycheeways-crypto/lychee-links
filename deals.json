@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T08:00:58+00:00",
+ "updated": "2026-12-27T08:31:00+00:00",
  "deals": [
+  {
+   "id": "1033",
+   "city": "Peking",
+   "from": "z Budapešti",
+   "price": "602 €",
+   "dates": "12. 4. – 29. 4. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122125129329538174",
+   "image": "img/1033.jpg",
+   "added": "2026-12-27T08:31:00+00:00"
+  },
   {
    "id": "1034",
    "city": "Bombaj",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124651699538174",
    "image": "img/995.jpg",
    "added": "2026-12-25T08:31:03+00:00"
-  },
-  {
-   "id": "994",
-   "city": "Malaga",
-   "from": "z Košíc",
-   "price": "42 €",
-   "dates": "21. 1. – 29. 1. 2027",
-   "subtitle": "Späť do Bratislavy · Priamy let",
-   "url": "https://www.facebook.com/1392156887321744_122124646563538174",
-   "image": "img/994.jpg",
-   "added": "2026-12-25T08:00:58+00:00"
   }
  ]
 }
