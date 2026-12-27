@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T09:30:55+00:00",
+ "updated": "2026-12-27T10:01:02+00:00",
  "deals": [
+  {
+   "id": "1028",
+   "city": "Atény",
+   "from": "z Bratislavy",
+   "price": "49 €",
+   "dates": "22. 1. – 24. 1. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122125150359538174",
+   "image": "img/1028.jpg",
+   "added": "2026-12-27T10:01:02+00:00"
+  },
   {
    "id": "1029",
    "city": "Casablanca",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124669069538174",
    "image": "img/998.jpg",
    "added": "2026-12-25T10:00:59+00:00"
-  },
-  {
-   "id": "997",
-   "city": "Kapské Mesto",
-   "from": "z Viedne",
-   "price": "578 €",
-   "dates": "14. 3. – 21. 3. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122124664629538174",
-   "image": "img/997.jpg",
-   "added": "2026-12-25T09:30:59+00:00"
   }
  ]
 }
