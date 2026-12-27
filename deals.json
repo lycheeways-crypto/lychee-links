@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T09:00:56+00:00",
+ "updated": "2026-12-27T09:30:55+00:00",
  "deals": [
+  {
+   "id": "1029",
+   "city": "Casablanca",
+   "from": "z Bratislavy",
+   "price": "189 €",
+   "dates": "5. 3. – 14. 3. 2027",
+   "subtitle": "1 prestup · Pegasus",
+   "url": "https://www.facebook.com/1392156887321744_122125146117538174",
+   "image": "img/1029.jpg",
+   "added": "2026-12-27T09:30:55+00:00"
+  },
   {
    "id": "1032",
    "city": "Sanya",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124664629538174",
    "image": "img/997.jpg",
    "added": "2026-12-25T09:30:59+00:00"
-  },
-  {
-   "id": "996",
-   "city": "Hanoj",
-   "from": "z Viedne",
-   "price": "553 €",
-   "dates": "1. 3. – 23. 3. 2027",
-   "subtitle": "2 prestupy",
-   "url": "https://www.facebook.com/1392156887321744_122124658821538174",
-   "image": "img/996.jpg",
-   "added": "2026-12-25T09:01:00+00:00"
   }
  ]
 }
