@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T08:31:00+00:00",
+ "updated": "2026-12-27T09:00:56+00:00",
  "deals": [
+  {
+   "id": "1032",
+   "city": "Sanya",
+   "from": "z Prahy",
+   "price": "604 €",
+   "dates": "1. 4. – 11. 4. 2027",
+   "subtitle": "Priamy let",
+   "url": "https://www.facebook.com/1392156887321744_122125134813538174",
+   "image": "img/1032.jpg",
+   "added": "2026-12-27T09:00:56+00:00"
+  },
   {
    "id": "1033",
    "city": "Peking",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124658821538174",
    "image": "img/996.jpg",
    "added": "2026-12-25T09:01:00+00:00"
-  },
-  {
-   "id": "995",
-   "city": "Brusel",
-   "from": "z Prahy",
-   "price": "67 €",
-   "dates": "9. 1. – 11. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122124651699538174",
-   "image": "img/995.jpg",
-   "added": "2026-12-25T08:31:03+00:00"
   }
  ]
 }
