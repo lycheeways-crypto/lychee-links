@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T10:01:02+00:00",
+ "updated": "2026-12-27T10:30:57+00:00",
  "deals": [
+  {
+   "id": "1027",
+   "city": "Benátky",
+   "from": "z Prahy",
+   "price": "38 €",
+   "dates": "16. 1. – 22. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122125156419538174",
+   "image": "img/1027.jpg",
+   "added": "2026-12-27T10:30:57+00:00"
+  },
   {
    "id": "1028",
    "city": "Atény",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124674475538174",
    "image": "img/1000.jpg",
    "added": "2026-12-25T10:31:02+00:00"
-  },
-  {
-   "id": "998",
-   "city": "Zanzibar",
-   "from": "z Bratislavy",
-   "price": "640 €",
-   "dates": "18. 1. – 24. 1. 2027",
-   "subtitle": "2 prestupy · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122124669069538174",
-   "image": "img/998.jpg",
-   "added": "2026-12-25T10:00:59+00:00"
   }
  ]
 }
