@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-28T16:31:06+00:00",
+ "updated": "2026-12-28T17:01:01+00:00",
  "deals": [
+  {
+   "id": "1056",
+   "city": "Astana",
+   "from": "z Budapešti",
+   "price": "162 €",
+   "dates": "4. 2. – 15. 2. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122125478457538174",
+   "image": "img/1056.jpg",
+   "added": "2026-12-28T17:01:01+00:00"
+  },
   {
    "id": "1055",
    "city": "Kuwait City",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125004457538174",
    "image": "img/1017.jpg",
    "added": "2026-12-26T18:01:01+00:00"
-  },
-  {
-   "id": "1016",
-   "city": "Chengdu",
-   "from": "z Prahy",
-   "price": "689 €",
-   "dates": "12. 5. – 31. 5. 2027",
-   "subtitle": "2 prestupy · Finnair",
-   "url": "https://www.facebook.com/1392156887321744_122124999933538174",
-   "image": "img/1016.jpg",
-   "added": "2026-12-26T17:31:24+00:00"
   }
  ]
 }
