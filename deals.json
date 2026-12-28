@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-28T13:31:00+00:00",
+ "updated": "2026-12-28T14:00:57+00:00",
  "deals": [
+  {
+   "id": "1046",
+   "city": "Phuket",
+   "from": "z Viedne",
+   "price": "551 €",
+   "dates": "12. 4. – 21. 4. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122125446741538174",
+   "image": "img/1046.jpg",
+   "added": "2026-12-28T14:00:57+00:00"
+  },
   {
    "id": "1045",
    "city": "Kuala Lumpur",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124959433538174",
    "image": "img/1011.jpg",
    "added": "2026-12-26T15:05:29+00:00"
-  },
-  {
-   "id": "1010",
-   "city": "Vilnius",
-   "from": "z Prahy",
-   "price": "49 €",
-   "dates": "18. 2. – 21. 2. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122124952605538174",
-   "image": "img/1010.jpg",
-   "added": "2026-12-26T14:31:07+00:00"
   }
  ]
 }
