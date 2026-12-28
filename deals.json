@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-28T13:00:57+00:00",
+ "updated": "2026-12-28T13:31:00+00:00",
  "deals": [
+  {
+   "id": "1045",
+   "city": "Kuala Lumpur",
+   "from": "z Viedne",
+   "price": "548 €",
+   "dates": "29. 4. – 10. 5. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122125441335538174",
+   "image": "img/1045.jpg",
+   "added": "2026-12-28T13:31:00+00:00"
+  },
   {
    "id": "1044",
    "city": "Varšava",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124952605538174",
    "image": "img/1010.jpg",
    "added": "2026-12-26T14:31:07+00:00"
-  },
-  {
-   "id": "1009",
-   "city": "Bucharest",
-   "from": "z Prahy",
-   "price": "50 €",
-   "dates": "5. 2. – 7. 2. 2027",
-   "subtitle": "Priamy let · Wizz Air Malta",
-   "url": "https://www.facebook.com/1392156887321744_122124946803538174",
-   "image": "img/1009.jpg",
-   "added": "2026-12-26T14:00:59+00:00"
   }
  ]
 }
