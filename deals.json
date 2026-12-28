@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-28T14:31:00+00:00",
+ "updated": "2026-12-28T15:01:06+00:00",
  "deals": [
+  {
+   "id": "1048",
+   "city": "Bangkok",
+   "from": "z Prahy",
+   "price": "506 €",
+   "dates": "30. 4. – 30. 5. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122125458057538174",
+   "image": "img/1048.jpg",
+   "added": "2026-12-28T15:01:06+00:00"
+  },
   {
    "id": "1047",
    "city": "Hanoj",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124980925538174",
    "image": "img/1013.jpg",
    "added": "2026-12-26T16:00:56+00:00"
-  },
-  {
-   "id": "1012",
-   "city": "Tirana",
-   "from": "z Prahy",
-   "price": "32 €",
-   "dates": "24. 1. – 28. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122124965169538174",
-   "image": "img/1012.jpg",
-   "added": "2026-12-26T15:30:59+00:00"
   }
  ]
 }
