@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T12:00:56+00:00",
+ "updated": "2026-12-28T11:01:00+00:00",
  "deals": [
+  {
+   "id": "1040",
+   "city": "Bari",
+   "from": "z Viedne",
+   "price": "31 €",
+   "dates": "13. 2. – 20. 2. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122125411563538174",
+   "image": "img/1040.jpg",
+   "added": "2026-12-28T11:01:00+00:00"
+  },
   {
    "id": "1024",
    "city": "Berlín",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124702753538174",
    "image": "img/1005.jpg",
    "added": "2026-12-25T12:30:58+00:00"
-  },
-  {
-   "id": "1004",
-   "city": "Jerevan",
-   "from": "z Košíc",
-   "price": "123 €",
-   "dates": "21. 1. – 7. 2. 2027",
-   "subtitle": "1 prestup · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122124696765538174",
-   "image": "img/1004.jpg",
-   "added": "2026-12-25T12:01:00+00:00"
   }
  ]
 }
