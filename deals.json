@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-28T14:00:57+00:00",
+ "updated": "2026-12-28T14:31:00+00:00",
  "deals": [
+  {
+   "id": "1047",
+   "city": "Hanoj",
+   "from": "z Prahy",
+   "price": "586 €",
+   "dates": "24. 5. – 1. 6. 2027",
+   "subtitle": "1 prestup · LOT",
+   "url": "https://www.facebook.com/1392156887321744_122125452021538174",
+   "image": "img/1047.jpg",
+   "added": "2026-12-28T14:31:00+00:00"
+  },
   {
    "id": "1046",
    "city": "Phuket",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124965169538174",
    "image": "img/1012.jpg",
    "added": "2026-12-26T15:30:59+00:00"
-  },
-  {
-   "id": "1011",
-   "city": "Norimberg",
-   "from": "z Budapešti",
-   "price": "42 €",
-   "dates": "22. 1. – 29. 1. 2027",
-   "subtitle": "Priamy let",
-   "url": "https://www.facebook.com/1392156887321744_122124959433538174",
-   "image": "img/1011.jpg",
-   "added": "2026-12-26T15:05:29+00:00"
   }
  ]
 }
