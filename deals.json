@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-28T11:01:00+00:00",
+ "updated": "2026-12-28T11:30:59+00:00",
  "deals": [
+  {
+   "id": "1041",
+   "city": "Düsseldorf",
+   "from": "z Budapešti",
+   "price": "65 €",
+   "dates": "15. 1. – 17. 1. 2027",
+   "subtitle": "Priamy let · Eurowings",
+   "url": "https://www.facebook.com/1392156887321744_122125419267538174",
+   "image": "img/1041.jpg",
+   "added": "2026-12-28T11:30:59+00:00"
+  },
   {
    "id": "1040",
    "city": "Bari",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122124710115538174",
    "image": "img/1006.jpg",
    "added": "2026-12-25T13:06:56+00:00"
-  },
-  {
-   "id": "1005",
-   "city": "San Jose Del Cabo",
-   "from": "z Viedne",
-   "price": "567 €",
-   "dates": "12. 3. – 26. 3. 2027",
-   "subtitle": "1 prestup · Condor",
-   "url": "https://www.facebook.com/1392156887321744_122124702753538174",
-   "image": "img/1005.jpg",
-   "added": "2026-12-25T12:30:58+00:00"
   }
  ]
 }
