@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-29T11:31:04+00:00",
+ "updated": "2026-12-29T12:01:01+00:00",
  "deals": [
+  {
+   "id": "1061",
+   "city": "Faro",
+   "from": "z Viedne",
+   "price": "78 €",
+   "dates": "15. 1. – 17. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122125673127538174",
+   "image": "img/1061.jpg",
+   "added": "2026-12-29T12:01:01+00:00"
+  },
   {
    "id": "1060",
    "city": "Sarajevo",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125026555538174",
    "image": "img/1022.jpg",
    "added": "2026-12-26T20:31:00+00:00"
-  },
-  {
-   "id": "1021",
-   "city": "New York",
-   "from": "z Košíc",
-   "price": "695 €",
-   "dates": "11. 1. – 17. 1. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122125022403538174",
-   "image": "img/1021.jpg",
-   "added": "2026-12-26T20:01:00+00:00"
   }
  ]
 }
