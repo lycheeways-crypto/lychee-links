@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-29T15:01:21+00:00",
+ "updated": "2026-12-29T15:31:01+00:00",
  "deals": [
+  {
+   "id": "1068",
+   "city": "Hurghada",
+   "from": "z Viedne",
+   "price": "137 €",
+   "dates": "7. 1. – 14. 1. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122125723053538174",
+   "image": "img/1068.jpg",
+   "added": "2026-12-29T15:31:01+00:00"
+  },
   {
    "id": "1067",
    "city": "Agadir",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125150359538174",
    "image": "img/1028.jpg",
    "added": "2026-12-27T10:01:02+00:00"
-  },
-  {
-   "id": "1029",
-   "city": "Casablanca",
-   "from": "z Bratislavy",
-   "price": "189 €",
-   "dates": "5. 3. – 14. 3. 2027",
-   "subtitle": "1 prestup · Pegasus",
-   "url": "https://www.facebook.com/1392156887321744_122125146117538174",
-   "image": "img/1029.jpg",
-   "added": "2026-12-27T09:30:55+00:00"
   }
  ]
 }
