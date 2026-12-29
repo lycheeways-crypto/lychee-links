@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-28T18:01:10+00:00",
+ "updated": "2026-12-29T11:00:58+00:00",
  "deals": [
+  {
+   "id": "1059",
+   "city": "Benátky",
+   "from": "z Budapešti",
+   "price": "28 €",
+   "dates": "15. 1. – 18. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122125661499538174",
+   "image": "img/1059.jpg",
+   "added": "2026-12-29T11:00:58+00:00"
+  },
   {
    "id": "1058",
    "city": "Chicago",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125017615538174",
    "image": "img/1020.jpg",
    "added": "2026-12-26T19:31:00+00:00"
-  },
-  {
-   "id": "1019",
-   "city": "Kuwait City",
-   "from": "z Budapešti",
-   "price": "212 €",
-   "dates": "15. 3. – 22. 3. 2027",
-   "subtitle": "1 prestup · Pegasus",
-   "url": "https://www.facebook.com/1392156887321744_122125013397538174",
-   "image": "img/1019.jpg",
-   "added": "2026-12-26T19:01:02+00:00"
   }
  ]
 }
