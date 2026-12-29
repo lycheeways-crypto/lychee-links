@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-29T12:30:56+00:00",
+ "updated": "2026-12-29T13:00:57+00:00",
  "deals": [
+  {
+   "id": "1063",
+   "city": "Berlín",
+   "from": "z Budapešti",
+   "price": "33 €",
+   "dates": "5. 2. – 13. 2. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122125687425538174",
+   "image": "img/1063.jpg",
+   "added": "2026-12-29T13:00:57+00:00"
+  },
   {
    "id": "1062",
    "city": "Bari",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125116867538174",
    "image": "img/1038.jpg",
    "added": "2026-12-27T07:31:18+00:00"
-  },
-  {
-   "id": "1023",
-   "city": "San Francisco",
-   "from": "z Budapešti",
-   "price": "662 €",
-   "dates": "13. 5. – 23. 5. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122125030539538174",
-   "image": "img/1023.jpg",
-   "added": "2026-12-26T21:00:56+00:00"
   }
  ]
 }
