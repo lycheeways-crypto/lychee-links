@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T13:01:03+00:00",
+ "updated": "2026-12-30T13:30:57+00:00",
  "deals": [
+  {
+   "id": "1086",
+   "city": "Jerevan",
+   "from": "z Budapešti",
+   "price": "32 €",
+   "dates": "1. 3. – 15. 3. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122125943673538174",
+   "image": "img/1086.jpg",
+   "added": "2026-12-30T13:30:57+00:00"
+  },
   {
    "id": "1083",
    "city": "Zanzibar",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125468323538174",
    "image": "img/1053.jpg",
    "added": "2026-12-28T16:01:10+00:00"
-  },
-  {
-   "id": "1051",
-   "city": "Agadir",
-   "from": "z Budapešti",
-   "price": "148 €",
-   "dates": "1. 2. – 8. 2. 2027",
-   "subtitle": "1 prestup · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122125463853538174",
-   "image": "img/1051.jpg",
-   "added": "2026-12-28T15:31:00+00:00"
   }
  ]
 }
