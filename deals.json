@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T14:00:54+00:00",
+ "updated": "2026-12-30T14:30:58+00:00",
  "deals": [
+  {
+   "id": "1088",
+   "city": "San Francisco",
+   "from": "z Prahy",
+   "price": "503 €",
+   "dates": "26. 4. – 10. 5. 2027",
+   "subtitle": "1 prestup · Condor",
+   "url": "https://www.facebook.com/1392156887321744_122125956735538174",
+   "image": "img/1088.jpg",
+   "added": "2026-12-30T14:30:58+00:00"
+  },
   {
    "id": "1087",
    "city": "New York",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125478457538174",
    "image": "img/1056.jpg",
    "added": "2026-12-28T17:01:01+00:00"
-  },
-  {
-   "id": "1055",
-   "city": "Kuwait City",
-   "from": "z Prahy",
-   "price": "225 €",
-   "dates": "21. 2. – 27. 2. 2027",
-   "subtitle": "1 prestup · Pegasus",
-   "url": "https://www.facebook.com/1392156887321744_122125473465538174",
-   "image": "img/1055.jpg",
-   "added": "2026-12-28T16:31:06+00:00"
   }
  ]
 }
