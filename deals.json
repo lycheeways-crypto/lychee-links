@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T13:30:57+00:00",
+ "updated": "2026-12-30T14:00:54+00:00",
  "deals": [
+  {
+   "id": "1087",
+   "city": "New York",
+   "from": "z Prahy",
+   "price": "303 €",
+   "dates": "11. 2. – 25. 2. 2027",
+   "subtitle": "1 prestup · Condor",
+   "url": "https://www.facebook.com/1392156887321744_122125949901538174",
+   "image": "img/1087.jpg",
+   "added": "2026-12-30T14:00:54+00:00"
+  },
   {
    "id": "1086",
    "city": "Jerevan",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125473465538174",
    "image": "img/1055.jpg",
    "added": "2026-12-28T16:31:06+00:00"
-  },
-  {
-   "id": "1053",
-   "city": "Colombo",
-   "from": "z Viedne",
-   "price": "570 €",
-   "dates": "26. 4. – 2. 5. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122125468323538174",
-   "image": "img/1053.jpg",
-   "added": "2026-12-28T16:01:10+00:00"
   }
  ]
 }
