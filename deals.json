@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T09:31:03+00:00",
+ "updated": "2026-12-30T10:01:00+00:00",
  "deals": [
+  {
+   "id": "1076",
+   "city": "Trapani",
+   "from": "z Bratislavy",
+   "price": "55 €",
+   "dates": "14. 3. – 18. 3. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122125902927538174",
+   "image": "img/1076.jpg",
+   "added": "2026-12-30T10:01:00+00:00"
+  },
   {
    "id": "1075",
    "city": "Pafos",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125431141538174",
    "image": "img/1043.jpg",
    "added": "2026-12-28T12:30:58+00:00"
-  },
-  {
-   "id": "1042",
-   "city": "Rím",
-   "from": "z Bratislavy",
-   "price": "26 €",
-   "dates": "25. 1. – 30. 1. 2027",
-   "subtitle": "Späť do Viedne · Priamy let",
-   "url": "https://www.facebook.com/1392156887321744_122125424439538174",
-   "image": "img/1042.jpg",
-   "added": "2026-12-28T12:00:57+00:00"
   }
  ]
 }
