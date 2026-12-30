@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T11:01:00+00:00",
+ "updated": "2026-12-30T11:30:59+00:00",
  "deals": [
+  {
+   "id": "1079",
+   "city": "Stockholm",
+   "from": "z Budapešti",
+   "price": "43 €",
+   "dates": "22. 1. – 24. 1. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122125916139538174",
+   "image": "img/1079.jpg",
+   "added": "2026-12-30T11:30:59+00:00"
+  },
   {
    "id": "1078",
    "city": "Tallinn",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125446741538174",
    "image": "img/1046.jpg",
    "added": "2026-12-28T14:00:57+00:00"
-  },
-  {
-   "id": "1045",
-   "city": "Kuala Lumpur",
-   "from": "z Viedne",
-   "price": "548 €",
-   "dates": "29. 4. – 10. 5. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122125441335538174",
-   "image": "img/1045.jpg",
-   "added": "2026-12-28T13:31:00+00:00"
   }
  ]
 }
