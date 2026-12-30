@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T10:31:06+00:00",
+ "updated": "2026-12-30T11:01:00+00:00",
  "deals": [
+  {
+   "id": "1078",
+   "city": "Tallinn",
+   "from": "z Budapešti",
+   "price": "47 €",
+   "dates": "16. 1. – 23. 1. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122125911213538174",
+   "image": "img/1078.jpg",
+   "added": "2026-12-30T11:01:00+00:00"
+  },
   {
    "id": "1077",
    "city": "Miláno",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125441335538174",
    "image": "img/1045.jpg",
    "added": "2026-12-28T13:31:00+00:00"
-  },
-  {
-   "id": "1044",
-   "city": "Varšava",
-   "from": "z Bratislavy",
-   "price": "32 €",
-   "dates": "25. 1. – 28. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122125435929538174",
-   "image": "img/1044.jpg",
-   "added": "2026-12-28T13:00:57+00:00"
   }
  ]
 }
