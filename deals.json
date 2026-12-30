@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T12:30:58+00:00",
+ "updated": "2026-12-30T13:01:03+00:00",
  "deals": [
+  {
+   "id": "1083",
+   "city": "Zanzibar",
+   "from": "z Prahy",
+   "price": "549 €",
+   "dates": "6. 3. – 16. 3. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122125935759538174",
+   "image": "img/1083.jpg",
+   "added": "2026-12-30T13:01:03+00:00"
+  },
   {
    "id": "1081",
    "city": "Jakarta",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125463853538174",
    "image": "img/1051.jpg",
    "added": "2026-12-28T15:31:00+00:00"
-  },
-  {
-   "id": "1048",
-   "city": "Bangkok",
-   "from": "z Prahy",
-   "price": "506 €",
-   "dates": "30. 4. – 30. 5. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122125458057538174",
-   "image": "img/1048.jpg",
-   "added": "2026-12-28T15:01:06+00:00"
   }
  ]
 }
