@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T16:30:56+00:00",
+ "updated": "2027-01-01T17:00:58+00:00",
  "deals": [
+  {
+   "id": "1120",
+   "city": "Soul",
+   "from": "z Prahy",
+   "price": "616 €",
+   "dates": "1. 6. – 10. 6. 2027",
+   "subtitle": "1 prestup · LOT",
+   "url": "https://www.facebook.com/1392156887321744_122126463129538174",
+   "image": "img/1120.jpg",
+   "added": "2027-01-01T17:00:58+00:00"
+  },
   {
    "id": "1118",
    "city": "Kapské Mesto",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125716345538174",
    "image": "img/1067.jpg",
    "added": "2026-12-29T15:01:21+00:00"
-  },
-  {
-   "id": "1066",
-   "city": "Kuala Lumpur",
-   "from": "z Budapešti",
-   "price": "640 €",
-   "dates": "16. 4. – 30. 4. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122125709805538174",
-   "image": "img/1066.jpg",
-   "added": "2026-12-29T14:31:09+00:00"
   }
  ]
 }
