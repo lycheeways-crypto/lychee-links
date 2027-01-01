@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T18:00:54+00:00",
+ "updated": "2027-01-01T18:30:57+00:00",
  "deals": [
+  {
+   "id": "1123",
+   "city": "Colombo",
+   "from": "z Prahy",
+   "price": "594 €",
+   "dates": "26. 3. – 9. 4. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122126482659538174",
+   "image": "img/1123.jpg",
+   "added": "2027-01-01T18:30:57+00:00"
+  },
   {
    "id": "1122",
    "city": "Hongkong",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125738689538174",
    "image": "img/1070.jpg",
    "added": "2026-12-29T16:31:00+00:00"
-  },
-  {
-   "id": "1069",
-   "city": "Dakar",
-   "from": "z Budapešti",
-   "price": "411 €",
-   "dates": "4. 2. – 4. 3. 2027",
-   "subtitle": "2 prestupy · Wizz Air Malta",
-   "url": "https://www.facebook.com/1392156887321744_122125730193538174",
-   "image": "img/1069.jpg",
-   "added": "2026-12-29T16:00:59+00:00"
   }
  ]
 }
