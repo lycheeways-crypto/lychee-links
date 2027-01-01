@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T12:30:52+00:00",
+ "updated": "2027-01-01T13:00:56+00:00",
  "deals": [
+  {
+   "id": "1110",
+   "city": "Girona",
+   "from": "z Bratislavy",
+   "price": "99 €",
+   "dates": "1. 6. – 4. 6. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122126422731538174",
+   "image": "img/1110.jpg",
+   "added": "2027-01-01T13:00:56+00:00"
+  },
   {
    "id": "1109",
    "city": "Malta",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125661499538174",
    "image": "img/1059.jpg",
    "added": "2026-12-29T11:00:58+00:00"
-  },
-  {
-   "id": "1058",
-   "city": "Chicago",
-   "from": "z Budapešti",
-   "price": "666 €",
-   "dates": "15. 4. – 1. 5. 2027",
-   "subtitle": "1 prestup · Iberia",
-   "url": "https://www.facebook.com/1392156887321744_122125486221538174",
-   "image": "img/1058.jpg",
-   "added": "2026-12-28T18:01:10+00:00"
   }
  ]
 }
