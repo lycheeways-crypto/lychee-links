@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T13:30:53+00:00",
+ "updated": "2027-01-01T14:00:54+00:00",
  "deals": [
+  {
+   "id": "1112",
+   "city": "Bali",
+   "from": "z Viedne",
+   "price": "581 €",
+   "dates": "27. 5. – 9. 6. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122126435109538174",
+   "image": "img/1112.jpg",
+   "added": "2027-01-01T14:00:54+00:00"
+  },
   {
    "id": "1111",
    "city": "Neapol",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125673127538174",
    "image": "img/1061.jpg",
    "added": "2026-12-29T12:01:01+00:00"
-  },
-  {
-   "id": "1060",
-   "city": "Sarajevo",
-   "from": "z Bratislavy",
-   "price": "26 €",
-   "dates": "7. 2. – 14. 2. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122125667343538174",
-   "image": "img/1060.jpg",
-   "added": "2026-12-29T11:31:04+00:00"
   }
  ]
 }
