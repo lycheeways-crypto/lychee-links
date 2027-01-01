@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T14:00:54+00:00",
+ "updated": "2027-01-01T14:30:53+00:00",
  "deals": [
+  {
+   "id": "1113",
+   "city": "Vientiane",
+   "from": "z Budapešti",
+   "price": "591 €",
+   "dates": "8. 4. – 19. 4. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122126438793538174",
+   "image": "img/1113.jpg",
+   "added": "2027-01-01T14:30:53+00:00"
+  },
   {
    "id": "1112",
    "city": "Bali",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125681167538174",
    "image": "img/1062.jpg",
    "added": "2026-12-29T12:30:56+00:00"
-  },
-  {
-   "id": "1061",
-   "city": "Faro",
-   "from": "z Viedne",
-   "price": "78 €",
-   "dates": "15. 1. – 17. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122125673127538174",
-   "image": "img/1061.jpg",
-   "added": "2026-12-29T12:01:01+00:00"
   }
  ]
 }
