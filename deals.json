@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T19:30:56+00:00",
+ "updated": "2027-01-01T20:00:51+00:00",
  "deals": [
+  {
+   "id": "1127",
+   "city": "Los Angeles",
+   "from": "z Budapešti",
+   "price": "551 €",
+   "dates": "12. 4. – 30. 4. 2027",
+   "subtitle": "2 prestupy · British Airways",
+   "url": "https://www.facebook.com/1392156887321744_122126499525538174",
+   "image": "img/1127.jpg",
+   "added": "2027-01-01T20:00:51+00:00"
+  },
   {
    "id": "1126",
    "city": "Toronto",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125754799538174",
    "image": "img/1073.jpg",
    "added": "2026-12-29T18:01:14+00:00"
-  },
-  {
-   "id": "1072",
-   "city": "Bengaluru",
-   "from": "z Prahy",
-   "price": "506 €",
-   "dates": "3. 3. – 16. 3. 2027",
-   "subtitle": "1 prestup · Etihad",
-   "url": "https://www.facebook.com/1392156887321744_122125748943538174",
-   "image": "img/1072.jpg",
-   "added": "2026-12-29T17:31:05+00:00"
   }
  ]
 }
