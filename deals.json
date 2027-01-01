@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T14:30:58+00:00",
+ "updated": "2027-01-01T12:00:56+00:00",
  "deals": [
+  {
+   "id": "1108",
+   "city": "Bristol",
+   "from": "z Prahy",
+   "price": "59 €",
+   "dates": "25. 1. – 1. 2. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122126411193538174",
+   "image": "img/1108.jpg",
+   "added": "2027-01-01T12:00:56+00:00"
+  },
   {
    "id": "1088",
    "city": "San Francisco",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125482609538174",
    "image": "img/1057.jpg",
    "added": "2026-12-28T17:30:59+00:00"
-  },
-  {
-   "id": "1056",
-   "city": "Astana",
-   "from": "z Budapešti",
-   "price": "162 €",
-   "dates": "4. 2. – 15. 2. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122125478457538174",
-   "image": "img/1056.jpg",
-   "added": "2026-12-28T17:01:01+00:00"
   }
  ]
 }
