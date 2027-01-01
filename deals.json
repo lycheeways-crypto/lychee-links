@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T15:00:50+00:00",
+ "updated": "2027-01-01T15:31:01+00:00",
  "deals": [
+  {
+   "id": "1115",
+   "city": "Phuket",
+   "from": "z Bratislavy",
+   "price": "686 €",
+   "dates": "16. 2. – 21. 2. 2027",
+   "subtitle": "3 prestupy · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122126448321538174",
+   "image": "img/1115.jpg",
+   "added": "2027-01-01T15:31:01+00:00"
+  },
   {
    "id": "1114",
    "city": "Hanoj",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125697139538174",
    "image": "img/1064.jpg",
    "added": "2026-12-29T13:31:04+00:00"
-  },
-  {
-   "id": "1063",
-   "city": "Berlín",
-   "from": "z Budapešti",
-   "price": "33 €",
-   "dates": "5. 2. – 13. 2. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122125687425538174",
-   "image": "img/1063.jpg",
-   "added": "2026-12-29T13:00:57+00:00"
   }
  ]
 }
