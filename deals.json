@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T14:30:53+00:00",
+ "updated": "2027-01-01T15:00:50+00:00",
  "deals": [
+  {
+   "id": "1114",
+   "city": "Hanoj",
+   "from": "z Budapešti",
+   "price": "569 €",
+   "dates": "9. 3. – 24. 3. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122126443011538174",
+   "image": "img/1114.jpg",
+   "added": "2027-01-01T15:00:50+00:00"
+  },
   {
    "id": "1113",
    "city": "Vientiane",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125687425538174",
    "image": "img/1063.jpg",
    "added": "2026-12-29T13:00:57+00:00"
-  },
-  {
-   "id": "1062",
-   "city": "Bari",
-   "from": "z Prahy",
-   "price": "53 €",
-   "dates": "16. 1. – 18. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122125681167538174",
-   "image": "img/1062.jpg",
-   "added": "2026-12-29T12:30:56+00:00"
   }
  ]
 }
