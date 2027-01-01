@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T18:30:57+00:00",
+ "updated": "2027-01-01T19:00:51+00:00",
  "deals": [
+  {
+   "id": "1125",
+   "city": "Jerevan",
+   "from": "z Prahy",
+   "price": "59 €",
+   "dates": "11. 1. – 20. 1. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122126487807538174",
+   "image": "img/1125.jpg",
+   "added": "2027-01-01T19:00:51+00:00"
+  },
   {
    "id": "1123",
    "city": "Colombo",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125743513538174",
    "image": "img/1071.jpg",
    "added": "2026-12-29T17:00:57+00:00"
-  },
-  {
-   "id": "1070",
-   "city": "Taipej",
-   "from": "z Budapešti",
-   "price": "496 €",
-   "dates": "8. 3. – 23. 3. 2027",
-   "subtitle": "1 prestup · Air China",
-   "url": "https://www.facebook.com/1392156887321744_122125738689538174",
-   "image": "img/1070.jpg",
-   "added": "2026-12-29T16:31:00+00:00"
   }
  ]
 }
