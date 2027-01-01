@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T15:31:01+00:00",
+ "updated": "2027-01-01T16:00:53+00:00",
  "deals": [
+  {
+   "id": "1116",
+   "city": "Kota-Kinabalu",
+   "from": "z Budapešti",
+   "price": "584 €",
+   "dates": "1. 4. – 12. 4. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122126453265538174",
+   "image": "img/1116.jpg",
+   "added": "2027-01-01T16:00:53+00:00"
+  },
   {
    "id": "1115",
    "city": "Phuket",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125701903538174",
    "image": "img/1065.jpg",
    "added": "2026-12-29T14:01:00+00:00"
-  },
-  {
-   "id": "1064",
-   "city": "Bangkok",
-   "from": "z Viedne",
-   "price": "486 €",
-   "dates": "15. 4. – 15. 5. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122125697139538174",
-   "image": "img/1064.jpg",
-   "added": "2026-12-29T13:31:04+00:00"
   }
  ]
 }
