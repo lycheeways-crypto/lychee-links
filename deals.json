@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T20:30:54+00:00",
+ "updated": "2027-01-02T08:00:51+00:00",
  "deals": [
+  {
+   "id": "1129",
+   "city": "Skopje",
+   "from": "z Budapešti",
+   "price": "33 €",
+   "dates": "29. 1. – 1. 2. 2027",
+   "subtitle": "Priamy let · Wizz Air",
+   "url": "https://www.facebook.com/1392156887321744_122126590809538174",
+   "image": "img/1129.jpg",
+   "added": "2027-01-02T08:00:51+00:00"
+  },
   {
    "id": "1128",
    "city": "Baltimore",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125898421538174",
    "image": "img/1075.jpg",
    "added": "2026-12-30T09:31:03+00:00"
-  },
-  {
-   "id": "1074",
-   "city": "Washington",
-   "from": "z Viedne",
-   "price": "652 €",
-   "dates": "9. 4. – 13. 4. 2027",
-   "subtitle": "1 prestup · TAP Air Portugal",
-   "url": "https://www.facebook.com/1392156887321744_122125759701538174",
-   "image": "img/1074.jpg",
-   "added": "2026-12-29T18:30:59+00:00"
   }
  ]
 }
