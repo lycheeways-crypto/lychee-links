@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-02T12:30:53+00:00",
+ "updated": "2027-01-02T13:00:53+00:00",
  "deals": [
+  {
+   "id": "1141",
+   "city": "Hongkong",
+   "from": "z Prahy",
+   "price": "576 €",
+   "dates": "1. 3. – 7. 3. 2027",
+   "subtitle": "2 prestupy",
+   "url": "https://www.facebook.com/1392156887321744_122126638035538174",
+   "image": "img/1141.jpg",
+   "added": "2027-01-02T13:00:53+00:00"
+  },
   {
    "id": "1139",
    "city": "Tangier",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125956735538174",
    "image": "img/1088.jpg",
    "added": "2026-12-30T14:30:58+00:00"
-  },
-  {
-   "id": "1087",
-   "city": "New York",
-   "from": "z Prahy",
-   "price": "303 €",
-   "dates": "11. 2. – 25. 2. 2027",
-   "subtitle": "1 prestup · Condor",
-   "url": "https://www.facebook.com/1392156887321744_122125949901538174",
-   "image": "img/1087.jpg",
-   "added": "2026-12-30T14:00:54+00:00"
   }
  ]
 }
