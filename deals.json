@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-02T10:30:55+00:00",
+ "updated": "2027-01-02T11:00:54+00:00",
  "deals": [
+  {
+   "id": "1136",
+   "city": "Phuket",
+   "from": "z Budapešti",
+   "price": "653 €",
+   "dates": "13. 5. – 20. 5. 2027",
+   "subtitle": "2 prestupy",
+   "url": "https://www.facebook.com/1392156887321744_122126618871538174",
+   "image": "img/1136.jpg",
+   "added": "2027-01-02T11:00:54+00:00"
+  },
   {
    "id": "1135",
    "city": "Phnom Penh",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125929951538174",
    "image": "img/1081.jpg",
    "added": "2026-12-30T12:30:58+00:00"
-  },
-  {
-   "id": "1080",
-   "city": "Yogyakarta",
-   "from": "z Viedne",
-   "price": "585 €",
-   "dates": "8. 4. – 19. 4. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122125921605538174",
-   "image": "img/1080.jpg",
-   "added": "2026-12-30T12:00:59+00:00"
   }
  ]
 }
