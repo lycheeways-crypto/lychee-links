@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-02T10:00:54+00:00",
+ "updated": "2027-01-02T10:30:55+00:00",
  "deals": [
+  {
+   "id": "1135",
+   "city": "Phnom Penh",
+   "from": "z Budapešti",
+   "price": "636 €",
+   "dates": "8. 4. – 19. 4. 2027",
+   "subtitle": "1 prestup",
+   "url": "https://www.facebook.com/1392156887321744_122126614431538174",
+   "image": "img/1135.jpg",
+   "added": "2027-01-02T10:30:55+00:00"
+  },
   {
    "id": "1133",
    "city": "Banja Luka",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125921605538174",
    "image": "img/1080.jpg",
    "added": "2026-12-30T12:00:59+00:00"
-  },
-  {
-   "id": "1079",
-   "city": "Stockholm",
-   "from": "z Budapešti",
-   "price": "43 €",
-   "dates": "22. 1. – 24. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122125916139538174",
-   "image": "img/1079.jpg",
-   "added": "2026-12-30T11:30:59+00:00"
   }
  ]
 }
