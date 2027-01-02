@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-02T11:30:52+00:00",
+ "updated": "2027-01-02T12:00:49+00:00",
  "deals": [
+  {
+   "id": "1138",
+   "city": "Agadir",
+   "from": "z Bratislavy",
+   "price": "62 €",
+   "dates": "10. 1. – 16. 1. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122126629419538174",
+   "image": "img/1138.jpg",
+   "added": "2027-01-02T12:00:49+00:00"
+  },
   {
    "id": "1137",
    "city": "Manila",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125943673538174",
    "image": "img/1086.jpg",
    "added": "2026-12-30T13:30:57+00:00"
-  },
-  {
-   "id": "1083",
-   "city": "Zanzibar",
-   "from": "z Prahy",
-   "price": "549 €",
-   "dates": "6. 3. – 16. 3. 2027",
-   "subtitle": "1 prestup",
-   "url": "https://www.facebook.com/1392156887321744_122125935759538174",
-   "image": "img/1083.jpg",
-   "added": "2026-12-30T13:01:03+00:00"
   }
  ]
 }
