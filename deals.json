@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-02T09:00:51+00:00",
+ "updated": "2027-01-02T09:30:53+00:00",
  "deals": [
+  {
+   "id": "1132",
+   "city": "Dublin",
+   "from": "z Bratislavy",
+   "price": "57 €",
+   "dates": "5. 2. – 7. 2. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122126605419538174",
+   "image": "img/1132.jpg",
+   "added": "2027-01-02T09:30:53+00:00"
+  },
   {
    "id": "1131",
    "city": "Benátky",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125911213538174",
    "image": "img/1078.jpg",
    "added": "2026-12-30T11:01:00+00:00"
-  },
-  {
-   "id": "1077",
-   "city": "Miláno",
-   "from": "z Budapešti",
-   "price": "30 €",
-   "dates": "21. 1. – 25. 1. 2027",
-   "subtitle": "Priamy let · Wizz Air Malta",
-   "url": "https://www.facebook.com/1392156887321744_122125907355538174",
-   "image": "img/1077.jpg",
-   "added": "2026-12-30T10:31:06+00:00"
   }
  ]
 }
