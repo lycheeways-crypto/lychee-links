@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-02T11:00:54+00:00",
+ "updated": "2027-01-02T11:30:52+00:00",
  "deals": [
+  {
+   "id": "1137",
+   "city": "Manila",
+   "from": "z Viedne",
+   "price": "664 €",
+   "dates": "20. 5. – 20. 6. 2027",
+   "subtitle": "1 prestup · Air China",
+   "url": "https://www.facebook.com/1392156887321744_122126623497538174",
+   "image": "img/1137.jpg",
+   "added": "2027-01-02T11:30:52+00:00"
+  },
   {
    "id": "1136",
    "city": "Phuket",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125935759538174",
    "image": "img/1083.jpg",
    "added": "2026-12-30T13:01:03+00:00"
-  },
-  {
-   "id": "1081",
-   "city": "Jakarta",
-   "from": "z Viedne",
-   "price": "698 €",
-   "dates": "10. 5. – 22. 5. 2027",
-   "subtitle": "3 prestupy",
-   "url": "https://www.facebook.com/1392156887321744_122125929951538174",
-   "image": "img/1081.jpg",
-   "added": "2026-12-30T12:30:58+00:00"
   }
  ]
 }
