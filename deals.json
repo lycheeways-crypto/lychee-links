@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-02T12:00:49+00:00",
+ "updated": "2027-01-02T12:30:53+00:00",
  "deals": [
+  {
+   "id": "1139",
+   "city": "Tangier",
+   "from": "z Prahy",
+   "price": "119 €",
+   "dates": "18. 2. – 21. 2. 2027",
+   "subtitle": "1 prestup · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122126634159538174",
+   "image": "img/1139.jpg",
+   "added": "2027-01-02T12:30:53+00:00"
+  },
   {
    "id": "1138",
    "city": "Agadir",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125949901538174",
    "image": "img/1087.jpg",
    "added": "2026-12-30T14:00:54+00:00"
-  },
-  {
-   "id": "1086",
-   "city": "Jerevan",
-   "from": "z Budapešti",
-   "price": "32 €",
-   "dates": "1. 3. – 15. 3. 2027",
-   "subtitle": "Priamy let · Wizz Air",
-   "url": "https://www.facebook.com/1392156887321744_122125943673538174",
-   "image": "img/1086.jpg",
-   "added": "2026-12-30T13:30:57+00:00"
   }
  ]
 }
