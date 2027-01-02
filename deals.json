@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-02T08:30:53+00:00",
+ "updated": "2027-01-02T09:00:51+00:00",
  "deals": [
+  {
+   "id": "1131",
+   "city": "Benátky",
+   "from": "z Prahy",
+   "price": "32 €",
+   "dates": "12. 2. – 15. 2. 2027",
+   "subtitle": "Späť do Budapešti · Priamy let",
+   "url": "https://www.facebook.com/1392156887321744_122126600301538174",
+   "image": "img/1131.jpg",
+   "added": "2027-01-02T09:00:51+00:00"
+  },
   {
    "id": "1130",
    "city": "Londýn",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125907355538174",
    "image": "img/1077.jpg",
    "added": "2026-12-30T10:31:06+00:00"
-  },
-  {
-   "id": "1076",
-   "city": "Trapani",
-   "from": "z Bratislavy",
-   "price": "55 €",
-   "dates": "14. 3. – 18. 3. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122125902927538174",
-   "image": "img/1076.jpg",
-   "added": "2026-12-30T10:01:00+00:00"
   }
  ]
 }
