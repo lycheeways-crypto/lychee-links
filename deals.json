@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-02T08:00:51+00:00",
+ "updated": "2027-01-02T08:30:53+00:00",
  "deals": [
+  {
+   "id": "1130",
+   "city": "Londýn",
+   "from": "z Bratislavy",
+   "price": "31 €",
+   "dates": "14. 2. – 20. 2. 2027",
+   "subtitle": "Priamy let · Ryanair",
+   "url": "https://www.facebook.com/1392156887321744_122126595981538174",
+   "image": "img/1130.jpg",
+   "added": "2027-01-02T08:30:53+00:00"
+  },
   {
    "id": "1129",
    "city": "Skopje",
@@ -319,17 +330,6 @@
    "url": "https://www.facebook.com/1392156887321744_122125902927538174",
    "image": "img/1076.jpg",
    "added": "2026-12-30T10:01:00+00:00"
-  },
-  {
-   "id": "1075",
-   "city": "Pafos",
-   "from": "z Bratislavy",
-   "price": "40 €",
-   "dates": "17. 1. – 22. 1. 2027",
-   "subtitle": "Priamy let · Ryanair",
-   "url": "https://www.facebook.com/1392156887321744_122125898421538174",
-   "image": "img/1075.jpg",
-   "added": "2026-12-30T09:31:03+00:00"
   }
  ]
 }
